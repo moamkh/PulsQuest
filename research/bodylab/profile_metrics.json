@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "seed": 42,
+  "alpha": 20.0,
+  "label_source": {
+    "kind": "explicit BODY-fit archive parent-directory group labels",
+    "groups": [
+      "female",
+      "male"
+    ],
+    "encoding": {
+      "female": 0,
+      "male": 1
+    },
+    "inference_from_measurements_or_names": false,
+    "measurement_archive": {
+      "female": 2675,
+      "male": 1474
+    },
+    "mesh_archive": {
+      "female": 2675,
+      "male": 1457
+    },
+    "paired_records": 4132,
+    "paired_group_disagreements": 0
+  },
+  "counts": {
+    "train": {
+      "female": 1974,
+      "male": 1129,
+      "total": 3103
+    },
+    "test": {
+      "female": 486,
+      "male": 290,
+      "total": 776
+    },
+    "groups": 3875,
+    "exact_duplicate_extra_rows": 4,
+    "train_test_group_overlap": 0
+  },
+  "original_v2_trained_on_both_groups": true,
+  "mean_corresponding_vertex_distance_mm": {
+    "pooled": {
+      "count": 776,
+      "before_mean_vertex_mm": 23.71314239501953,
+      "after_mean_vertex_mm": 23.612582630940405,
+      "change_mean_vertex_mm": -0.10055976407912581
+    },
+    "female": {
+      "count": 486,
+      "before_mean_vertex_mm": 22.752384185791016,
+      "after_mean_vertex_mm": 22.67451366731505,
+      "change_mean_vertex_mm": -0.07787051847596516
+    },
+    "male": {
+      "count": 290,
+      "before_mean_vertex_mm": 25.32322120666504,
+      "after_mean_vertex_mm": 25.18465682515397,
+      "change_mean_vertex_mm": -0.13856438151107042
+    }
+  },
+  "rank_one": {
+    "formula": "V2_model_bin_prediction + (s - a - Z @ b) * d",
+    "train_s_mean": 0.36384144376409927,
+    "train_s_sd": 0.4811037804504918,
+    "train_s_variance_ddof": 0,
+    "denominator": 184.49817267666498,
+    "direct_refit_cross_products": "float64 against train-centered XYZ targets",
+    "direct_refit_actual_max_abs_m": 8.35658653608462e-06,
+    "direct_refit_train_max_abs_m": 9.488304952842697e-06,
+    "direct_refit_train_test_and_both_profiles_max_abs_m": 9.488304952842697e-06,
+    "tolerance_m": 1e-05
+  },
+  "same_input_effect": {
+    "default_no_selection_byte_identical_to_v2": true,
+    "default_no_selection_max_abs_change_m": 0.0,
+    "input_feature_sha256_unchanged": true,
+    "female_vs_male_mean_vertex_displacement_mm": 9.571952383960383,
+    "female_vs_male_max_abs_coordinate_m": 0.03095298523993534
+  },
+  "artifacts": {
+    "v2_model": {
+      "bytes": 1238296,
+      "sha256_before": "d5b810ef256f2009225fc0344f03e13276277428f5e3bc328d4932650484f884",
+      "sha256_after": "d5b810ef256f2009225fc0344f03e13276277428f5e3bc328d4932650484f884",
+      "unchanged": true
+    },
+    "v2_trainer_unchanged": true,
+    "v2_metrics_unchanged": true,
+    "profile_delta": {
+      "bytes": 77448,
+      "float32_values": 19362,
+      "layout": "little-endian flat float32 [a, b(14), d(19347)]",
+      "sha256": "25c50f847817be90ec378cccf47530e117b911ef1815052450830d9de01ff211"
+    }
+  },
+  "test_tuning": false,
+  "production_deployment": false,
+  "elapsed_seconds": 10.72453040000073
+}

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "bytes": 1238296,
+  "consumed_bytes": 1238296,
+  "sha256": "d5b810ef256f2009225fc0344f03e13276277428f5e3bc328d4932650484f884",
+  "arrays_finite": true,
+  "positive_stdev": true,
+  "face_index_min": 0,
+  "face_index_max": 6448,
+  "all_test_reconstruction_max_abs_m": 2.384185791015625e-07,
+  "train_test_group_overlap": 0
+}

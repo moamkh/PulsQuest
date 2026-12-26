@@ -1,0 +1,12260 @@
+[
+ {
+  "name": "Atlas",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12519",
+  "first": 0,
+  "count": 2952,
+  "bounds": [
+   -0.0414,
+   1.5403,
+   -0.0387,
+   0.0402,
+   1.5595,
+   0.0083
+  ]
+ },
+ {
+  "name": "Axis",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12520",
+  "first": 2952,
+  "count": 3228,
+  "bounds": [
+   -0.026,
+   1.5113,
+   -0.0426,
+   0.0244,
+   1.5563,
+   0.0072
+  ]
+ },
+ {
+  "name": "Body of sternum",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA7487",
+  "first": 6180,
+  "count": 5568,
+  "bounds": [
+   -0.0234,
+   1.2578,
+   0.0859,
+   0.024,
+   1.3678,
+   0.1345
+  ]
+ },
+ {
+  "name": "Distal phalanx of left big toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32651",
+  "first": 11748,
+  "count": 564,
+  "bounds": [
+   0.1025,
+   0.0081,
+   0.1314,
+   0.1251,
+   0.0189,
+   0.1566
+  ]
+ },
+ {
+  "name": "Distal phalanx of left fourth toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32657",
+  "first": 12312,
+  "count": 360,
+  "bounds": [
+   0.1552,
+   0.0079,
+   0.1161,
+   0.1641,
+   0.0146,
+   0.1272
+  ]
+ },
+ {
+  "name": "Distal phalanx of left index finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23953",
+  "first": 12672,
+  "count": 390,
+  "bounds": [
+   0.3013,
+   0.74,
+   0.0903,
+   0.3112,
+   0.7536,
+   0.1074
+  ]
+ },
+ {
+  "name": "Distal phalanx of left little finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23959",
+  "first": 13062,
+  "count": 360,
+  "bounds": [
+   0.2189,
+   0.7547,
+   0.0892,
+   0.2272,
+   0.7674,
+   0.103
+  ]
+ },
+ {
+  "name": "Distal phalanx of left little toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32659",
+  "first": 13422,
+  "count": 360,
+  "bounds": [
+   0.1613,
+   0.0076,
+   0.097,
+   0.1694,
+   0.013,
+   0.1072
+  ]
+ },
+ {
+  "name": "Distal phalanx of left middle finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23955",
+  "first": 13782,
+  "count": 360,
+  "bounds": [
+   0.2714,
+   0.7315,
+   0.0988,
+   0.2808,
+   0.7445,
+   0.1158
+  ]
+ },
+ {
+  "name": "Distal phalanx of left ring finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23957",
+  "first": 14142,
+  "count": 360,
+  "bounds": [
+   0.2453,
+   0.7429,
+   0.0994,
+   0.2536,
+   0.752,
+   0.115
+  ]
+ },
+ {
+  "name": "Distal phalanx of left second toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32653",
+  "first": 14502,
+  "count": 360,
+  "bounds": [
+   0.1322,
+   0.0079,
+   0.1417,
+   0.1434,
+   0.0149,
+   0.1546
+  ]
+ },
+ {
+  "name": "Distal phalanx of left third toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32655",
+  "first": 14862,
+  "count": 402,
+  "bounds": [
+   0.1458,
+   0.0079,
+   0.133,
+   0.1548,
+   0.0136,
+   0.1443
+  ]
+ },
+ {
+  "name": "Distal phalanx of left thumb",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23951",
+  "first": 15264,
+  "count": 360,
+  "bounds": [
+   0.3108,
+   0.7974,
+   0.0779,
+   0.3239,
+   0.8203,
+   0.094
+  ]
+ },
+ {
+  "name": "Distal phalanx of right big toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32650",
+  "first": 15624,
+  "count": 594,
+  "bounds": [
+   -0.1249,
+   0.0082,
+   0.1315,
+   -0.1026,
+   0.0191,
+   0.1567
+  ]
+ },
+ {
+  "name": "Distal phalanx of right fourth toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32656",
+  "first": 16218,
+  "count": 360,
+  "bounds": [
+   -0.1641,
+   0.0077,
+   0.1162,
+   -0.1553,
+   0.0146,
+   0.1272
+  ]
+ },
+ {
+  "name": "Distal phalanx of right index finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24460",
+  "first": 16578,
+  "count": 360,
+  "bounds": [
+   -0.3114,
+   0.74,
+   0.0903,
+   -0.3014,
+   0.7538,
+   0.1074
+  ]
+ },
+ {
+  "name": "Distal phalanx of right little finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24463",
+  "first": 16938,
+  "count": 360,
+  "bounds": [
+   -0.2272,
+   0.7549,
+   0.0889,
+   -0.2189,
+   0.7674,
+   0.1025
+  ]
+ },
+ {
+  "name": "Distal phalanx of right little toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32658",
+  "first": 17298,
+  "count": 360,
+  "bounds": [
+   -0.1693,
+   0.0078,
+   0.0969,
+   -0.1612,
+   0.013,
+   0.1072
+  ]
+ },
+ {
+  "name": "Distal phalanx of right middle finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24461",
+  "first": 17658,
+  "count": 360,
+  "bounds": [
+   -0.2809,
+   0.7312,
+   0.0989,
+   -0.2714,
+   0.7446,
+   0.1161
+  ]
+ },
+ {
+  "name": "Distal phalanx of right ring finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24462",
+  "first": 18018,
+  "count": 336,
+  "bounds": [
+   -0.2536,
+   0.743,
+   0.0994,
+   -0.2453,
+   0.7521,
+   0.1151
+  ]
+ },
+ {
+  "name": "Distal phalanx of right second toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32652",
+  "first": 18354,
+  "count": 360,
+  "bounds": [
+   -0.1433,
+   0.0078,
+   0.1417,
+   -0.1324,
+   0.0151,
+   0.1548
+  ]
+ },
+ {
+  "name": "Distal phalanx of right third toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32654",
+  "first": 18714,
+  "count": 360,
+  "bounds": [
+   -0.1548,
+   0.0079,
+   0.1331,
+   -0.1459,
+   0.0137,
+   0.1444
+  ]
+ },
+ {
+  "name": "Distal phalanx of right thumb",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24459",
+  "first": 19074,
+  "count": 360,
+  "bounds": [
+   -0.3239,
+   0.7973,
+   0.0778,
+   -0.3103,
+   0.8203,
+   0.094
+  ]
+ },
+ {
+  "name": "Eighth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9991",
+  "first": 19434,
+  "count": 3798,
+  "bounds": [
+   -0.0337,
+   1.2319,
+   -0.0784,
+   0.0322,
+   1.2912,
+   -0.0074
+  ]
+ },
+ {
+  "name": "Eleventh thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA10059",
+  "first": 23232,
+  "count": 3864,
+  "bounds": [
+   -0.0267,
+   1.1539,
+   -0.0663,
+   0.0256,
+   1.2074,
+   0.0132
+  ]
+ },
+ {
+  "name": "Ethmoid",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA52740",
+  "first": 27096,
+  "count": 18654,
+  "bounds": [
+   -0.0215,
+   1.5754,
+   0.0405,
+   0.0202,
+   1.6105,
+   0.0879
+  ]
+ },
+ {
+  "name": "External ear",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA52781",
+  "first": 45750,
+  "count": 5238,
+  "bounds": [
+   -0.0844,
+   1.5579,
+   -0.0127,
+   0.0831,
+   1.6148,
+   0.0245
+  ]
+ },
+ {
+  "name": "Fifth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12523",
+  "first": 50988,
+  "count": 3084,
+  "bounds": [
+   -0.0297,
+   1.4719,
+   -0.0432,
+   0.0283,
+   1.4961,
+   0.0115
+  ]
+ },
+ {
+  "name": "Fifth lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA13076",
+  "first": 54072,
+  "count": 5556,
+  "bounds": [
+   -0.051,
+   0.9828,
+   -0.0611,
+   0.0496,
+   1.0329,
+   0.0198
+  ]
+ },
+ {
+  "name": "Fifth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9922",
+  "first": 59628,
+  "count": 3138,
+  "bounds": [
+   -0.0362,
+   1.3179,
+   -0.0793,
+   0.0349,
+   1.3754,
+   -0.0133
+  ]
+ },
+ {
+  "name": "First lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA13072",
+  "first": 62766,
+  "count": 4650,
+  "bounds": [
+   -0.0357,
+   1.0933,
+   -0.0501,
+   0.0345,
+   1.15,
+   0.0302
+  ]
+ },
+ {
+  "name": "First thoracic vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9165",
+  "first": 67416,
+  "count": 2622,
+  "bounds": [
+   -0.0372,
+   1.4254,
+   -0.0622,
+   0.0359,
+   1.455,
+   0.0076
+  ]
+ },
+ {
+  "name": "Fourth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12522",
+  "first": 70038,
+  "count": 2892,
+  "bounds": [
+   -0.0278,
+   1.4827,
+   -0.0385,
+   0.0263,
+   1.5103,
+   0.0098
+  ]
+ },
+ {
+  "name": "Fourth lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA13075",
+  "first": 72930,
+  "count": 5166,
+  "bounds": [
+   -0.0425,
+   1.0168,
+   -0.0532,
+   0.0414,
+   1.0615,
+   0.0311
+  ]
+ },
+ {
+  "name": "Fourth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9248",
+  "first": 78096,
+  "count": 3072,
+  "bounds": [
+   -0.0355,
+   1.356,
+   -0.079,
+   0.0343,
+   1.3994,
+   -0.0097
+  ]
+ },
+ {
+  "name": "Frontal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA52734",
+  "first": 81168,
+  "count": 17412,
+  "bounds": [
+   -0.0633,
+   1.599,
+   0.0275,
+   0.062,
+   1.708,
+   0.0981
+  ]
+ },
+ {
+  "name": "Intervertebral disk of axis",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA25058",
+  "first": 98580,
+  "count": 3894,
+  "bounds": [
+   -0.0134,
+   1.5196,
+   -0.0101,
+   0.0117,
+   1.5291,
+   0.0079
+  ]
+ },
+ {
+  "name": "Intervertebral disk of eighth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13505",
+  "first": 102474,
+  "count": 3018,
+  "bounds": [
+   -0.0184,
+   1.2529,
+   -0.0409,
+   0.0171,
+   1.2674,
+   -0.0051
+  ]
+ },
+ {
+  "name": "Intervertebral disk of eleventh thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13508",
+  "first": 105492,
+  "count": 3498,
+  "bounds": [
+   -0.0208,
+   1.1697,
+   -0.0223,
+   0.0194,
+   1.1864,
+   0.0177
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fifth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13898",
+  "first": 108990,
+  "count": 1002,
+  "bounds": [
+   -0.0148,
+   1.4707,
+   -0.0038,
+   0.0135,
+   1.4814,
+   0.0127
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fifth lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA16037",
+  "first": 109992,
+  "count": 3672,
+  "bounds": [
+   -0.0244,
+   0.9729,
+   -0.0254,
+   0.023,
+   1.0019,
+   0.0118
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fifth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13502",
+  "first": 113664,
+  "count": 1926,
+  "bounds": [
+   -0.0159,
+   1.3326,
+   -0.0457,
+   0.0146,
+   1.3431,
+   -0.014
+  ]
+ },
+ {
+  "name": "Intervertebral disk of first lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA16033",
+  "first": 115590,
+  "count": 3666,
+  "bounds": [
+   -0.0218,
+   1.1107,
+   -0.0048,
+   0.0205,
+   1.1267,
+   0.033
+  ]
+ },
+ {
+  "name": "Intervertebral disk of first thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA10458",
+  "first": 119256,
+  "count": 1284,
+  "bounds": [
+   -0.0171,
+   1.42,
+   -0.0154,
+   0.0154,
+   1.4328,
+   0.0045
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fourth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13897",
+  "first": 120540,
+  "count": 972,
+  "bounds": [
+   -0.0134,
+   1.4868,
+   -0.0051,
+   0.0121,
+   1.4974,
+   0.012
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fourth lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA16036",
+  "first": 121512,
+  "count": 3684,
+  "bounds": [
+   -0.0252,
+   1.0089,
+   -0.0151,
+   0.0239,
+   1.0317,
+   0.0234
+  ]
+ },
+ {
+  "name": "Intervertebral disk of fourth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13501",
+  "first": 125196,
+  "count": 1638,
+  "bounds": [
+   -0.0155,
+   1.3561,
+   -0.0416,
+   0.0142,
+   1.3694,
+   -0.0126
+  ]
+ },
+ {
+  "name": "Intervertebral disk of ninth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13506",
+  "first": 126834,
+  "count": 3042,
+  "bounds": [
+   -0.0195,
+   1.2252,
+   -0.0357,
+   0.0183,
+   1.2406,
+   0.0003
+  ]
+ },
+ {
+  "name": "Intervertebral disk of second lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA16034",
+  "first": 129876,
+  "count": 3570,
+  "bounds": [
+   -0.023,
+   1.0792,
+   -0.0011,
+   0.0216,
+   1.0907,
+   0.0367
+  ]
+ },
+ {
+  "name": "Intervertebral disk of second thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13495",
+  "first": 133446,
+  "count": 1440,
+  "bounds": [
+   -0.0166,
+   1.3989,
+   -0.024,
+   0.0153,
+   1.4137,
+   -0.0011
+  ]
+ },
+ {
+  "name": "Intervertebral disk of seventh cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13900",
+  "first": 134886,
+  "count": 1134,
+  "bounds": [
+   -0.0163,
+   1.4383,
+   -0.0095,
+   0.0149,
+   1.4498,
+   0.0083
+  ]
+ },
+ {
+  "name": "Intervertebral disk of seventh thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13504",
+  "first": 136020,
+  "count": 2742,
+  "bounds": [
+   -0.0176,
+   1.2791,
+   -0.0464,
+   0.0163,
+   1.2913,
+   -0.0099
+  ]
+ },
+ {
+  "name": "Intervertebral disk of sixth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13899",
+  "first": 138762,
+  "count": 936,
+  "bounds": [
+   -0.0148,
+   1.4554,
+   -0.0058,
+   0.0134,
+   1.4649,
+   0.011
+  ]
+ },
+ {
+  "name": "Intervertebral disk of sixth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13503",
+  "first": 139698,
+  "count": 2682,
+  "bounds": [
+   -0.0176,
+   1.3053,
+   -0.0487,
+   0.0164,
+   1.3173,
+   -0.0131
+  ]
+ },
+ {
+  "name": "Intervertebral disk of tenth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13507",
+  "first": 142380,
+  "count": 3234,
+  "bounds": [
+   -0.02,
+   1.198,
+   -0.0296,
+   0.0187,
+   1.2134,
+   0.0084
+  ]
+ },
+ {
+  "name": "Intervertebral disk of third cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13896",
+  "first": 145614,
+  "count": 804,
+  "bounds": [
+   -0.012,
+   1.505,
+   -0.0066,
+   0.0107,
+   1.5112,
+   0.0093
+  ]
+ },
+ {
+  "name": "Intervertebral disk of third lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA16035",
+  "first": 146418,
+  "count": 3618,
+  "bounds": [
+   -0.0229,
+   1.0415,
+   -0.0047,
+   0.0217,
+   1.0588,
+   0.0335
+  ]
+ },
+ {
+  "name": "Intervertebral disk of third thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA13500",
+  "first": 150036,
+  "count": 1542,
+  "bounds": [
+   -0.0154,
+   1.3778,
+   -0.0336,
+   0.0141,
+   1.3925,
+   -0.0077
+  ]
+ },
+ {
+  "name": "Left calcaneus",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24498",
+  "first": 151578,
+  "count": 2394,
+  "bounds": [
+   0.045,
+   0.0097,
+   -0.0551,
+   0.1006,
+   0.059,
+   0.0148
+  ]
+ },
+ {
+  "name": "Left capitate",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24447",
+  "first": 153972,
+  "count": 546,
+  "bounds": [
+   0.2486,
+   0.8603,
+   0.0313,
+   0.2643,
+   0.8827,
+   0.048
+  ]
+ },
+ {
+  "name": "Left clavicle",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA13323",
+  "first": 154518,
+  "count": 2208,
+  "bounds": [
+   0.0084,
+   1.3866,
+   -0.0249,
+   0.1439,
+   1.4333,
+   0.0678
+  ]
+ },
+ {
+  "name": "Left cornea",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "eye",
+  "fma": "FMA58240",
+  "first": 156726,
+  "count": 2100,
+  "bounds": [
+   0.0228,
+   1.5888,
+   0.0819,
+   0.0368,
+   1.6029,
+   0.0867
+  ]
+ },
+ {
+  "name": "Left cuboid bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24529",
+  "first": 158826,
+  "count": 1272,
+  "bounds": [
+   0.0821,
+   0.0266,
+   0.0039,
+   0.1151,
+   0.0562,
+   0.0374
+  ]
+ },
+ {
+  "name": "Left eighth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8310",
+  "first": 160098,
+  "count": 10002,
+  "bounds": [
+   0.0124,
+   1.1528,
+   -0.0747,
+   0.1316,
+   1.2894,
+   0.0834
+  ]
+ },
+ {
+  "name": "Left eleventh rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8532",
+  "first": 170100,
+  "count": 5838,
+  "bounds": [
+   0.0163,
+   1.0862,
+   -0.0613,
+   0.11,
+   1.1999,
+   0.0167
+  ]
+ },
+ {
+  "name": "Left femur",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24475",
+  "first": 175938,
+  "count": 7824,
+  "bounds": [
+   0.032,
+   0.4462,
+   -0.0298,
+   0.1502,
+   0.9124,
+   0.033
+  ]
+ },
+ {
+  "name": "Left fibula",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24481",
+  "first": 183762,
+  "count": 2352,
+  "bounds": [
+   0.0845,
+   0.0529,
+   -0.0307,
+   0.1201,
+   0.4372,
+   -0.0013
+  ]
+ },
+ {
+  "name": "Left fifth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8112",
+  "first": 186114,
+  "count": 1140,
+  "bounds": [
+   0.0177,
+   1.2498,
+   0.11,
+   0.082,
+   1.2933,
+   0.1297
+  ]
+ },
+ {
+  "name": "Left fifth metacarpal bone",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24473",
+  "first": 187254,
+  "count": 810,
+  "bounds": [
+   0.2253,
+   0.8102,
+   0.0409,
+   0.2453,
+   0.8649,
+   0.0651
+  ]
+ },
+ {
+  "name": "Left fifth metatarsal bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24516",
+  "first": 188064,
+  "count": 1140,
+  "bounds": [
+   0.1064,
+   0.0084,
+   0.01,
+   0.1523,
+   0.0383,
+   0.0756
+  ]
+ },
+ {
+  "name": "Left fifth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8093",
+  "first": 189204,
+  "count": 11652,
+  "bounds": [
+   0.014,
+   1.2503,
+   -0.0666,
+   0.1258,
+   1.3694,
+   0.1183
+  ]
+ },
+ {
+  "name": "Left first costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8005",
+  "first": 200856,
+  "count": 672,
+  "bounds": [
+   0.0195,
+   1.3751,
+   0.043,
+   0.0562,
+   1.3984,
+   0.0714
+  ]
+ },
+ {
+  "name": "Left first metacarpal bone",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24465",
+  "first": 201528,
+  "count": 870,
+  "bounds": [
+   0.2724,
+   0.8384,
+   0.0441,
+   0.3096,
+   0.8755,
+   0.0745
+  ]
+ },
+ {
+  "name": "Left first metatarsal bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24508",
+  "first": 202398,
+  "count": 1404,
+  "bounds": [
+   0.075,
+   0.013,
+   0.0507,
+   0.1044,
+   0.0558,
+   0.1129
+  ]
+ },
+ {
+  "name": "Left first rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA7987",
+  "first": 203802,
+  "count": 3930,
+  "bounds": [
+   0.0138,
+   1.3882,
+   -0.0149,
+   0.0684,
+   1.4486,
+   0.0511
+  ]
+ },
+ {
+  "name": "Left fourth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8167",
+  "first": 207732,
+  "count": 690,
+  "bounds": [
+   0.0143,
+   1.2892,
+   0.105,
+   0.0597,
+   1.3137,
+   0.1193
+  ]
+ },
+ {
+  "name": "Left fourth metacarpal bone",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24471",
+  "first": 208422,
+  "count": 858,
+  "bounds": [
+   0.2415,
+   0.8034,
+   0.0366,
+   0.2538,
+   0.8632,
+   0.0626
+  ]
+ },
+ {
+  "name": "Left fourth metatarsal bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24514",
+  "first": 209280,
+  "count": 1002,
+  "bounds": [
+   0.1018,
+   0.0107,
+   0.0277,
+   0.1426,
+   0.0461,
+   0.0901
+  ]
+ },
+ {
+  "name": "Left fourth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8148",
+  "first": 210282,
+  "count": 10620,
+  "bounds": [
+   0.0129,
+   1.2892,
+   -0.0561,
+   0.1163,
+   1.3935,
+   0.1129
+  ]
+ },
+ {
+  "name": "Left hamate",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24449",
+  "first": 220902,
+  "count": 576,
+  "bounds": [
+   0.2368,
+   0.8594,
+   0.032,
+   0.2516,
+   0.8787,
+   0.0545
+  ]
+ },
+ {
+  "name": "Left hip bone",
+  "group": "bones",
+  "region": "joints",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA16587",
+  "first": 221478,
+  "count": 6126,
+  "bounds": [
+   0.0028,
+   0.8301,
+   -0.078,
+   0.1448,
+   1.0361,
+   0.0596
+  ]
+ },
+ {
+  "name": "Left humerus",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23131",
+  "first": 227604,
+  "count": 5820,
+  "bounds": [
+   0.1401,
+   1.1075,
+   -0.0283,
+   0.2408,
+   1.4146,
+   0.0209
+  ]
+ },
+ {
+  "name": "Left inferior nasal concha",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA54738",
+  "first": 233424,
+  "count": 630,
+  "bounds": [
+   0.0046,
+   1.5608,
+   0.0546,
+   0.0159,
+   1.5762,
+   0.0901
+  ]
+ },
+ {
+  "name": "Left intermediate cuneiform bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24524",
+  "first": 234054,
+  "count": 558,
+  "bounds": [
+   0.082,
+   0.0437,
+   0.0303,
+   0.102,
+   0.0668,
+   0.051
+  ]
+ },
+ {
+  "name": "Left lacrimal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA53646",
+  "first": 234612,
+  "count": 582,
+  "bounds": [
+   0.0073,
+   1.576,
+   0.0715,
+   0.0179,
+   1.6049,
+   0.0854
+  ]
+ },
+ {
+  "name": "Left lateral cuneiform bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24526",
+  "first": 235194,
+  "count": 816,
+  "bounds": [
+   0.0873,
+   0.0375,
+   0.0216,
+   0.1129,
+   0.0632,
+   0.0458
+  ]
+ },
+ {
+  "name": "Left lateral nasal cartilage",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA59513",
+  "first": 236010,
+  "count": 444,
+  "bounds": [
+   -0.0003,
+   1.5604,
+   0.0915,
+   0.0136,
+   1.5889,
+   0.1291
+  ]
+ },
+ {
+  "name": "Left lower central secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA57143",
+  "first": 236454,
+  "count": 822,
+  "bounds": [
+   -0.0005,
+   1.5062,
+   0.081,
+   0.0054,
+   1.5316,
+   0.0991
+  ]
+ },
+ {
+  "name": "Left lower first secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55704",
+  "first": 237276,
+  "count": 1584,
+  "bounds": [
+   0.0164,
+   1.5172,
+   0.0597,
+   0.0288,
+   1.5369,
+   0.0747
+  ]
+ },
+ {
+  "name": "Left lower first secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55693",
+  "first": 238860,
+  "count": 1056,
+  "bounds": [
+   0.0126,
+   1.5102,
+   0.0741,
+   0.0205,
+   1.5327,
+   0.0882
+  ]
+ },
+ {
+  "name": "Left lower lateral secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA57141",
+  "first": 239916,
+  "count": 864,
+  "bounds": [
+   0.0036,
+   1.5065,
+   0.0817,
+   0.0114,
+   1.5316,
+   0.0984
+  ]
+ },
+ {
+  "name": "Left lower second secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55703",
+  "first": 240780,
+  "count": 1452,
+  "bounds": [
+   0.0201,
+   1.5227,
+   0.047,
+   0.0321,
+   1.5413,
+   0.0635
+  ]
+ },
+ {
+  "name": "Left lower second secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55692",
+  "first": 242232,
+  "count": 1008,
+  "bounds": [
+   0.0156,
+   1.5106,
+   0.0681,
+   0.0237,
+   1.5339,
+   0.0813
+  ]
+ },
+ {
+  "name": "Left lower secondary canine tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55687",
+  "first": 243240,
+  "count": 1062,
+  "bounds": [
+   0.0077,
+   1.5053,
+   0.079,
+   0.0163,
+   1.5321,
+   0.0945
+  ]
+ },
+ {
+  "name": "Left lunate",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24438",
+  "first": 244302,
+  "count": 426,
+  "bounds": [
+   0.2363,
+   0.8753,
+   0.0313,
+   0.2529,
+   0.888,
+   0.0478
+  ]
+ },
+ {
+  "name": "Left major alar cartilage",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA59506",
+  "first": 244728,
+  "count": 432,
+  "bounds": [
+   0.0001,
+   1.5541,
+   0.0934,
+   0.0139,
+   1.5688,
+   0.1285
+  ]
+ },
+ {
+  "name": "Left maxilla",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA53650",
+  "first": 245160,
+  "count": 6234,
+  "bounds": [
+   -0.0031,
+   1.5422,
+   0.0475,
+   0.0458,
+   1.6114,
+   0.1036
+  ]
+ },
+ {
+  "name": "Left medial cuneiform bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24522",
+  "first": 251394,
+  "count": 1194,
+  "bounds": [
+   0.0661,
+   0.033,
+   0.0327,
+   0.0941,
+   0.0639,
+   0.0612
+  ]
+ },
+ {
+  "name": "Left nasal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA53648",
+  "first": 252588,
+  "count": 522,
+  "bounds": [
+   -0.0025,
+   1.58,
+   0.09,
+   0.0072,
+   1.6115,
+   0.11
+  ]
+ },
+ {
+  "name": "Left ninth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8391",
+  "first": 253110,
+  "count": 9090,
+  "bounds": [
+   0.0146,
+   1.1283,
+   -0.0718,
+   0.1278,
+   1.2634,
+   0.0563
+  ]
+ },
+ {
+  "name": "Left palatine bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA53656",
+  "first": 262200,
+  "count": 1806,
+  "bounds": [
+   -0.0015,
+   1.5483,
+   0.024,
+   0.0275,
+   1.5915,
+   0.0707
+  ]
+ },
+ {
+  "name": "Left parietal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA52789",
+  "first": 264006,
+  "count": 15852,
+  "bounds": [
+   -0.0079,
+   1.596,
+   -0.0941,
+   0.0749,
+   1.7144,
+   0.0524
+  ]
+ },
+ {
+  "name": "Left patella",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24487",
+  "first": 279858,
+  "count": 678,
+  "bounds": [
+   0.0606,
+   0.4396,
+   0.0216,
+   0.1022,
+   0.4789,
+   0.0434
+  ]
+ },
+ {
+  "name": "Left pisiform",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24442",
+  "first": 280536,
+  "count": 360,
+  "bounds": [
+   0.2318,
+   0.8678,
+   0.0477,
+   0.24,
+   0.8794,
+   0.0583
+  ]
+ },
+ {
+  "name": "Left radius",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23465",
+  "first": 280896,
+  "count": 1524,
+  "bounds": [
+   0.2198,
+   0.8843,
+   -0.0178,
+   0.2791,
+   1.1131,
+   0.0479
+  ]
+ },
+ {
+  "name": "Left scaphoid",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24436",
+  "first": 282420,
+  "count": 552,
+  "bounds": [
+   0.2495,
+   0.8744,
+   0.0322,
+   0.273,
+   0.8898,
+   0.0471
+  ]
+ },
+ {
+  "name": "Left scapula",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA13396",
+  "first": 282972,
+  "count": 23604,
+  "bounds": [
+   0.0571,
+   1.2621,
+   -0.0844,
+   0.1665,
+   1.428,
+   0.0235
+  ]
+ },
+ {
+  "name": "Left sclera",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "eye",
+  "fma": "FMA58272",
+  "first": 306576,
+  "count": 5922,
+  "bounds": [
+   0.016,
+   1.5831,
+   0.0595,
+   0.0423,
+   1.6093,
+   0.0841
+  ]
+ },
+ {
+  "name": "Left second costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8031",
+  "first": 312498,
+  "count": 612,
+  "bounds": [
+   0.0103,
+   1.3483,
+   0.0784,
+   0.0481,
+   1.3661,
+   0.0989
+  ]
+ },
+ {
+  "name": "Left second metacarpal bone",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24467",
+  "first": 313110,
+  "count": 1020,
+  "bounds": [
+   0.2618,
+   0.7972,
+   0.0378,
+   0.2926,
+   0.8649,
+   0.0631
+  ]
+ },
+ {
+  "name": "Left second metatarsal bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24510",
+  "first": 314130,
+  "count": 1122,
+  "bounds": [
+   0.0906,
+   0.0119,
+   0.0432,
+   0.1211,
+   0.0598,
+   0.1081
+  ]
+ },
+ {
+  "name": "Left second rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8012",
+  "first": 315252,
+  "count": 6708,
+  "bounds": [
+   0.0148,
+   1.3516,
+   -0.0287,
+   0.0956,
+   1.4371,
+   0.0878
+  ]
+ },
+ {
+  "name": "Left seventh costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8275",
+  "first": 321960,
+  "count": 2424,
+  "bounds": [
+   0.0033,
+   1.1807,
+   0.0916,
+   0.1085,
+   1.2645,
+   0.1339
+  ]
+ },
+ {
+  "name": "Left seventh rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8256",
+  "first": 324384,
+  "count": 12036,
+  "bounds": [
+   0.0124,
+   1.1833,
+   -0.0748,
+   0.1358,
+   1.3184,
+   0.1009
+  ]
+ },
+ {
+  "name": "Left sixth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8221",
+  "first": 336420,
+  "count": 1572,
+  "bounds": [
+   0.0139,
+   1.2157,
+   0.1059,
+   0.0929,
+   1.2753,
+   0.1328
+  ]
+ },
+ {
+  "name": "Left sixth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8202",
+  "first": 337992,
+  "count": 12312,
+  "bounds": [
+   0.0128,
+   1.2161,
+   -0.0757,
+   0.1331,
+   1.3449,
+   0.1142
+  ]
+ },
+ {
+  "name": "Left talus",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24483",
+  "first": 350304,
+  "count": 2088,
+  "bounds": [
+   0.0496,
+   0.0469,
+   -0.0303,
+   0.0902,
+   0.0812,
+   0.0264
+  ]
+ },
+ {
+  "name": "Left temporal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA52739",
+  "first": 352392,
+  "count": 5586,
+  "bounds": [
+   0.0116,
+   1.5537,
+   -0.0442,
+   0.0725,
+   1.6296,
+   0.0543
+  ]
+ },
+ {
+  "name": "Left tenth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8472",
+  "first": 357978,
+  "count": 8190,
+  "bounds": [
+   0.0156,
+   1.1011,
+   -0.068,
+   0.1223,
+   1.2371,
+   0.0384
+  ]
+ },
+ {
+  "name": "Left third costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "left",
+  "kind": "cartilage",
+  "fma": "FMA8058",
+  "first": 366168,
+  "count": 630,
+  "bounds": [
+   0.0132,
+   1.3207,
+   0.0921,
+   0.0506,
+   1.338,
+   0.1107
+  ]
+ },
+ {
+  "name": "Left third metacarpal bone",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24469",
+  "first": 366798,
+  "count": 1038,
+  "bounds": [
+   0.2524,
+   0.7988,
+   0.0331,
+   0.2721,
+   0.8631,
+   0.0635
+  ]
+ },
+ {
+  "name": "Left third metatarsal bone",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24512",
+  "first": 367836,
+  "count": 1050,
+  "bounds": [
+   0.0983,
+   0.0116,
+   0.0388,
+   0.1336,
+   0.0544,
+   0.1015
+  ]
+ },
+ {
+  "name": "Left third rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8039",
+  "first": 368886,
+  "count": 8700,
+  "bounds": [
+   0.0128,
+   1.322,
+   -0.0424,
+   0.1076,
+   1.4141,
+   0.0999
+  ]
+ },
+ {
+  "name": "Left tibia",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24478",
+  "first": 377586,
+  "count": 3984,
+  "bounds": [
+   0.035,
+   0.072,
+   -0.0273,
+   0.1095,
+   0.452,
+   0.0352
+  ]
+ },
+ {
+  "name": "Left trapezium",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24444",
+  "first": 381570,
+  "count": 522,
+  "bounds": [
+   0.2648,
+   0.864,
+   0.0384,
+   0.2818,
+   0.8839,
+   0.0552
+  ]
+ },
+ {
+  "name": "Left trapezoid",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24445",
+  "first": 382092,
+  "count": 474,
+  "bounds": [
+   0.2623,
+   0.8608,
+   0.0343,
+   0.2731,
+   0.8734,
+   0.0491
+  ]
+ },
+ {
+  "name": "Left twelfth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA8534",
+  "first": 382566,
+  "count": 3378,
+  "bounds": [
+   0.0169,
+   1.0895,
+   -0.0513,
+   0.0852,
+   1.1673,
+   -0.0132
+  ]
+ },
+ {
+  "name": "Left ulna",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23468",
+  "first": 385944,
+  "count": 1722,
+  "bounds": [
+   0.1969,
+   0.8833,
+   -0.0348,
+   0.2471,
+   1.1306,
+   0.044
+  ]
+ },
+ {
+  "name": "Left upper central secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55682",
+  "first": 387666,
+  "count": 1158,
+  "bounds": [
+   -0.0005,
+   1.5305,
+   0.0912,
+   0.0084,
+   1.5569,
+   0.104
+  ]
+ },
+ {
+  "name": "Left upper first secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55699",
+  "first": 388824,
+  "count": 1938,
+  "bounds": [
+   0.0183,
+   1.536,
+   0.0633,
+   0.0299,
+   1.5606,
+   0.0749
+  ]
+ },
+ {
+  "name": "Left upper first secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55690",
+  "first": 390762,
+  "count": 1446,
+  "bounds": [
+   0.0152,
+   1.5328,
+   0.0802,
+   0.0245,
+   1.5612,
+   0.0882
+  ]
+ },
+ {
+  "name": "Left upper lateral secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55683",
+  "first": 392208,
+  "count": 1236,
+  "bounds": [
+   0.006,
+   1.5298,
+   0.0897,
+   0.0156,
+   1.5587,
+   0.1013
+  ]
+ },
+ {
+  "name": "Left upper second secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55700",
+  "first": 393444,
+  "count": 1662,
+  "bounds": [
+   0.0177,
+   1.5397,
+   0.0555,
+   0.0295,
+   1.5622,
+   0.0653
+  ]
+ },
+ {
+  "name": "Left upper second secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55691",
+  "first": 395106,
+  "count": 1314,
+  "bounds": [
+   0.0183,
+   1.534,
+   0.0743,
+   0.0276,
+   1.5599,
+   0.0819
+  ]
+ },
+ {
+  "name": "Left upper secondary canine tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "tooth",
+  "fma": "FMA55799",
+  "first": 396420,
+  "count": 1248,
+  "bounds": [
+   0.0122,
+   1.5313,
+   0.0874,
+   0.0214,
+   1.5626,
+   0.0966
+  ]
+ },
+ {
+  "name": "Left zygomatic bone",
+  "group": "bones",
+  "region": "head",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA52893",
+  "first": 397668,
+  "count": 1716,
+  "bounds": [
+   0.0319,
+   1.5587,
+   0.0424,
+   0.0632,
+   1.6149,
+   0.0821
+  ]
+ },
+ {
+  "name": "Mandible",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA52748",
+  "first": 399384,
+  "count": 6690,
+  "bounds": [
+   -0.0538,
+   1.4997,
+   0.0105,
+   0.0525,
+   1.5842,
+   0.0945
+  ]
+ },
+ {
+  "name": "Manubrium",
+  "group": "bones",
+  "region": "chest",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA7486",
+  "first": 406074,
+  "count": 3054,
+  "bounds": [
+   -0.0273,
+   1.3584,
+   0.0516,
+   0.0274,
+   1.4034,
+   0.0993
+  ]
+ },
+ {
+  "name": "Middle phalanx of left fourth toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32647",
+  "first": 409128,
+  "count": 360,
+  "bounds": [
+   0.149,
+   0.0083,
+   0.1061,
+   0.1614,
+   0.0161,
+   0.1195
+  ]
+ },
+ {
+  "name": "Middle phalanx of left index finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23938",
+  "first": 409488,
+  "count": 390,
+  "bounds": [
+   0.2944,
+   0.7491,
+   0.0721,
+   0.3089,
+   0.7696,
+   0.0927
+  ]
+ },
+ {
+  "name": "Middle phalanx of left little finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23944",
+  "first": 409878,
+  "count": 360,
+  "bounds": [
+   0.2189,
+   0.7657,
+   0.0756,
+   0.2303,
+   0.7851,
+   0.0921
+  ]
+ },
+ {
+  "name": "Middle phalanx of left little toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA230988",
+  "first": 410238,
+  "count": 360,
+  "bounds": [
+   0.1581,
+   0.0081,
+   0.0922,
+   0.1666,
+   0.0143,
+   0.0996
+  ]
+ },
+ {
+  "name": "Middle phalanx of left middle finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23940",
+  "first": 410598,
+  "count": 456,
+  "bounds": [
+   0.2665,
+   0.7405,
+   0.0785,
+   0.2802,
+   0.7659,
+   0.1016
+  ]
+ },
+ {
+  "name": "Middle phalanx of left ring finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA23942",
+  "first": 411054,
+  "count": 432,
+  "bounds": [
+   0.2428,
+   0.7479,
+   0.0775,
+   0.2545,
+   0.7718,
+   0.1012
+  ]
+ },
+ {
+  "name": "Middle phalanx of left second toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32643",
+  "first": 411486,
+  "count": 384,
+  "bounds": [
+   0.1252,
+   0.0103,
+   0.1283,
+   0.1392,
+   0.0188,
+   0.1453
+  ]
+ },
+ {
+  "name": "Middle phalanx of left third toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32645",
+  "first": 411870,
+  "count": 360,
+  "bounds": [
+   0.1389,
+   0.0091,
+   0.1196,
+   0.1518,
+   0.017,
+   0.1365
+  ]
+ },
+ {
+  "name": "Middle phalanx of right fourth toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32646",
+  "first": 412230,
+  "count": 420,
+  "bounds": [
+   -0.1613,
+   0.0082,
+   0.1061,
+   -0.1492,
+   0.0162,
+   0.1195
+  ]
+ },
+ {
+  "name": "Middle phalanx of right index finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24455",
+  "first": 412650,
+  "count": 396,
+  "bounds": [
+   -0.3089,
+   0.7491,
+   0.072,
+   -0.2944,
+   0.7696,
+   0.0928
+  ]
+ },
+ {
+  "name": "Middle phalanx of right little finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24458",
+  "first": 413046,
+  "count": 360,
+  "bounds": [
+   -0.2305,
+   0.7657,
+   0.0755,
+   -0.219,
+   0.7853,
+   0.0921
+  ]
+ },
+ {
+  "name": "Middle phalanx of right little toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA230986",
+  "first": 413406,
+  "count": 360,
+  "bounds": [
+   -0.1667,
+   0.008,
+   0.0921,
+   -0.1581,
+   0.0144,
+   0.0995
+  ]
+ },
+ {
+  "name": "Middle phalanx of right middle finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24456",
+  "first": 413766,
+  "count": 510,
+  "bounds": [
+   -0.2801,
+   0.7406,
+   0.0786,
+   -0.2666,
+   0.7659,
+   0.1015
+  ]
+ },
+ {
+  "name": "Middle phalanx of right ring finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24457",
+  "first": 414276,
+  "count": 390,
+  "bounds": [
+   -0.2543,
+   0.7478,
+   0.0772,
+   -0.2428,
+   0.7717,
+   0.1013
+  ]
+ },
+ {
+  "name": "Middle phalanx of right second toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32642",
+  "first": 414666,
+  "count": 378,
+  "bounds": [
+   -0.1394,
+   0.0101,
+   0.1284,
+   -0.1252,
+   0.0187,
+   0.1453
+  ]
+ },
+ {
+  "name": "Middle phalanx of right third toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32644",
+  "first": 415044,
+  "count": 360,
+  "bounds": [
+   -0.1517,
+   0.0093,
+   0.1196,
+   -0.1389,
+   0.0171,
+   0.1364
+  ]
+ },
+ {
+  "name": "Navicular bone of left foot",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA24501",
+  "first": 415404,
+  "count": 888,
+  "bounds": [
+   0.0579,
+   0.0471,
+   0.015,
+   0.0966,
+   0.0718,
+   0.0418
+  ]
+ },
+ {
+  "name": "Navicular bone of right foot",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24500",
+  "first": 416292,
+  "count": 858,
+  "bounds": [
+   -0.0968,
+   0.0473,
+   0.015,
+   -0.0582,
+   0.0718,
+   0.0417
+  ]
+ },
+ {
+  "name": "Ninth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA10014",
+  "first": 417150,
+  "count": 3774,
+  "bounds": [
+   -0.0344,
+   1.2048,
+   -0.0732,
+   0.033,
+   1.263,
+   -0.0017
+  ]
+ },
+ {
+  "name": "Occipital bone",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA52735",
+  "first": 420924,
+  "count": 14940,
+  "bounds": [
+   -0.062,
+   1.5559,
+   -0.0973,
+   0.0607,
+   1.6625,
+   0.0216
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left big toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA43254",
+  "first": 435864,
+  "count": 900,
+  "bounds": [
+   0.0867,
+   0.0097,
+   0.1067,
+   0.1171,
+   0.0266,
+   0.14
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left fourth toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32639",
+  "first": 436764,
+  "count": 522,
+  "bounds": [
+   0.1344,
+   0.0085,
+   0.0851,
+   0.1559,
+   0.0216,
+   0.109
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left index finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA71915",
+  "first": 437286,
+  "count": 642,
+  "bounds": [
+   0.2809,
+   0.7638,
+   0.0549,
+   0.3027,
+   0.8015,
+   0.0777
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left little finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA66791",
+  "first": 437928,
+  "count": 474,
+  "bounds": [
+   0.2222,
+   0.7815,
+   0.0594,
+   0.2363,
+   0.8139,
+   0.0801
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left little toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32641",
+  "first": 438402,
+  "count": 498,
+  "bounds": [
+   0.143,
+   0.0083,
+   0.0696,
+   0.1648,
+   0.0181,
+   0.0945
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left middle finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA71908",
+  "first": 438900,
+  "count": 732,
+  "bounds": [
+   0.2592,
+   0.7624,
+   0.0559,
+   0.2774,
+   0.8031,
+   0.0848
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left ring finger",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA71916",
+  "first": 439632,
+  "count": 564,
+  "bounds": [
+   0.2405,
+   0.7683,
+   0.0564,
+   0.2539,
+   0.807,
+   0.0826
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left second toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32635",
+  "first": 440196,
+  "count": 516,
+  "bounds": [
+   0.1114,
+   0.0116,
+   0.1042,
+   0.1334,
+   0.0236,
+   0.1323
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left third toe",
+  "group": "bones",
+  "region": "left leg",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA32637",
+  "first": 440712,
+  "count": 486,
+  "bounds": [
+   0.1251,
+   0.0105,
+   0.0953,
+   0.1458,
+   0.0221,
+   0.1235
+  ]
+ },
+ {
+  "name": "Proximal phalanx of left thumb",
+  "group": "bones",
+  "region": "left arm",
+  "side": "left",
+  "kind": "bone",
+  "fma": "FMA65470",
+  "first": 441198,
+  "count": 480,
+  "bounds": [
+   0.2987,
+   0.8136,
+   0.0633,
+   0.3185,
+   0.8451,
+   0.0854
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right big toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA43253",
+  "first": 441678,
+  "count": 786,
+  "bounds": [
+   -0.1171,
+   0.0095,
+   0.1068,
+   -0.0867,
+   0.0267,
+   0.14
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right fourth toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32638",
+  "first": 442464,
+  "count": 522,
+  "bounds": [
+   -0.1559,
+   0.0085,
+   0.0851,
+   -0.1343,
+   0.0216,
+   0.1091
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right index finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24451",
+  "first": 442986,
+  "count": 600,
+  "bounds": [
+   -0.3026,
+   0.7639,
+   0.0549,
+   -0.281,
+   0.8013,
+   0.0774
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right little finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24454",
+  "first": 443586,
+  "count": 456,
+  "bounds": [
+   -0.2363,
+   0.7815,
+   0.0594,
+   -0.2223,
+   0.8141,
+   0.0802
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right little toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32640",
+  "first": 444042,
+  "count": 486,
+  "bounds": [
+   -0.1648,
+   0.0082,
+   0.0695,
+   -0.1429,
+   0.0181,
+   0.0948
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right middle finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24452",
+  "first": 444528,
+  "count": 702,
+  "bounds": [
+   -0.2773,
+   0.7626,
+   0.0558,
+   -0.2592,
+   0.803,
+   0.0849
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right ring finger",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24453",
+  "first": 445230,
+  "count": 576,
+  "bounds": [
+   -0.2538,
+   0.7681,
+   0.0563,
+   -0.2406,
+   0.807,
+   0.0827
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right second toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32634",
+  "first": 445806,
+  "count": 492,
+  "bounds": [
+   -0.1336,
+   0.0112,
+   0.1042,
+   -0.1114,
+   0.0236,
+   0.1324
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right third toe",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA32636",
+  "first": 446298,
+  "count": 504,
+  "bounds": [
+   -0.1458,
+   0.0106,
+   0.0952,
+   -0.1252,
+   0.0218,
+   0.1235
+  ]
+ },
+ {
+  "name": "Proximal phalanx of right thumb",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24450",
+  "first": 446802,
+  "count": 534,
+  "bounds": [
+   -0.3187,
+   0.8137,
+   0.0633,
+   -0.2986,
+   0.8453,
+   0.0856
+  ]
+ },
+ {
+  "name": "Right calcaneus",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24497",
+  "first": 447336,
+  "count": 2322,
+  "bounds": [
+   -0.1008,
+   0.0096,
+   -0.0553,
+   -0.0449,
+   0.059,
+   0.0148
+  ]
+ },
+ {
+  "name": "Right capitate",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24446",
+  "first": 449658,
+  "count": 606,
+  "bounds": [
+   -0.2645,
+   0.8603,
+   0.0312,
+   -0.2484,
+   0.8827,
+   0.0482
+  ]
+ },
+ {
+  "name": "Right clavicle",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA13322",
+  "first": 450264,
+  "count": 2214,
+  "bounds": [
+   -0.1453,
+   1.3867,
+   -0.0248,
+   -0.0097,
+   1.4336,
+   0.0675
+  ]
+ },
+ {
+  "name": "Right cornea",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "eye",
+  "fma": "FMA58239",
+  "first": 452478,
+  "count": 2100,
+  "bounds": [
+   -0.0381,
+   1.5888,
+   0.0818,
+   -0.0241,
+   1.6029,
+   0.0867
+  ]
+ },
+ {
+  "name": "Right cuboid bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24528",
+  "first": 454578,
+  "count": 1182,
+  "bounds": [
+   -0.1151,
+   0.027,
+   0.0044,
+   -0.0824,
+   0.056,
+   0.0375
+  ]
+ },
+ {
+  "name": "Right eighth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8283",
+  "first": 455760,
+  "count": 10002,
+  "bounds": [
+   -0.1329,
+   1.1528,
+   -0.0747,
+   -0.0137,
+   1.2894,
+   0.0834
+  ]
+ },
+ {
+  "name": "Right eleventh rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8531",
+  "first": 465762,
+  "count": 5838,
+  "bounds": [
+   -0.1114,
+   1.0863,
+   -0.0613,
+   -0.0176,
+   1.1998,
+   0.0167
+  ]
+ },
+ {
+  "name": "Right femur",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24474",
+  "first": 471600,
+  "count": 7584,
+  "bounds": [
+   -0.1501,
+   0.4463,
+   -0.0298,
+   -0.0319,
+   0.9124,
+   0.0329
+  ]
+ },
+ {
+  "name": "Right fibula",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24480",
+  "first": 479184,
+  "count": 2316,
+  "bounds": [
+   -0.1202,
+   0.0528,
+   -0.0308,
+   -0.0844,
+   0.4372,
+   -0.0012
+  ]
+ },
+ {
+  "name": "Right fifth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA8070",
+  "first": 481500,
+  "count": 1224,
+  "bounds": [
+   -0.0821,
+   1.2498,
+   0.11,
+   -0.0177,
+   1.2934,
+   0.1297
+  ]
+ },
+ {
+  "name": "Right fifth metacarpal bone",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24472",
+  "first": 482724,
+  "count": 780,
+  "bounds": [
+   -0.2453,
+   0.8101,
+   0.0408,
+   -0.2254,
+   0.865,
+   0.0652
+  ]
+ },
+ {
+  "name": "Right fifth metatarsal bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24515",
+  "first": 483504,
+  "count": 1164,
+  "bounds": [
+   -0.1523,
+   0.0084,
+   0.0102,
+   -0.1066,
+   0.0382,
+   0.0758
+  ]
+ },
+ {
+  "name": "Right fifth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8066",
+  "first": 484668,
+  "count": 11652,
+  "bounds": [
+   -0.1271,
+   1.2503,
+   -0.0666,
+   -0.0153,
+   1.3694,
+   0.1183
+  ]
+ },
+ {
+  "name": "Right first costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA7875",
+  "first": 496320,
+  "count": 708,
+  "bounds": [
+   -0.0562,
+   1.3751,
+   0.0429,
+   -0.0195,
+   1.3983,
+   0.0714
+  ]
+ },
+ {
+  "name": "Right first metacarpal bone",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24464",
+  "first": 497028,
+  "count": 726,
+  "bounds": [
+   -0.3096,
+   0.8384,
+   0.0443,
+   -0.2722,
+   0.8753,
+   0.0744
+  ]
+ },
+ {
+  "name": "Right first metatarsal bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24507",
+  "first": 497754,
+  "count": 1374,
+  "bounds": [
+   -0.1044,
+   0.0128,
+   0.0507,
+   -0.0751,
+   0.0559,
+   0.1129
+  ]
+ },
+ {
+  "name": "Right first rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA7857",
+  "first": 499128,
+  "count": 3930,
+  "bounds": [
+   -0.0698,
+   1.3882,
+   -0.0149,
+   -0.0151,
+   1.4486,
+   0.0511
+  ]
+ },
+ {
+  "name": "Right fourth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA7976",
+  "first": 503058,
+  "count": 726,
+  "bounds": [
+   -0.0599,
+   1.2892,
+   0.1049,
+   -0.0143,
+   1.3136,
+   0.1193
+  ]
+ },
+ {
+  "name": "Right fourth metacarpal bone",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24470",
+  "first": 503784,
+  "count": 870,
+  "bounds": [
+   -0.2537,
+   0.8034,
+   0.0366,
+   -0.2414,
+   0.8633,
+   0.0627
+  ]
+ },
+ {
+  "name": "Right fourth metatarsal bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24513",
+  "first": 504654,
+  "count": 1074,
+  "bounds": [
+   -0.1427,
+   0.0108,
+   0.0277,
+   -0.1019,
+   0.0462,
+   0.0902
+  ]
+ },
+ {
+  "name": "Right fourth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA7957",
+  "first": 505728,
+  "count": 10596,
+  "bounds": [
+   -0.1176,
+   1.2892,
+   -0.0561,
+   -0.015,
+   1.3935,
+   0.1129
+  ]
+ },
+ {
+  "name": "Right hamate",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24448",
+  "first": 516324,
+  "count": 624,
+  "bounds": [
+   -0.2519,
+   0.8594,
+   0.0321,
+   -0.2366,
+   0.8788,
+   0.0546
+  ]
+ },
+ {
+  "name": "Right hip bone",
+  "group": "bones",
+  "region": "joints",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA16586",
+  "first": 516948,
+  "count": 6270,
+  "bounds": [
+   -0.1449,
+   0.8303,
+   -0.0782,
+   -0.0028,
+   1.036,
+   0.0597
+  ]
+ },
+ {
+  "name": "Right humerus",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA23130",
+  "first": 523218,
+  "count": 5952,
+  "bounds": [
+   -0.2407,
+   1.1076,
+   -0.0283,
+   -0.1402,
+   1.4146,
+   0.0209
+  ]
+ },
+ {
+  "name": "Right inferior nasal concha",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA54737",
+  "first": 529170,
+  "count": 672,
+  "bounds": [
+   -0.0165,
+   1.5568,
+   0.0507,
+   -0.0067,
+   1.5764,
+   0.0868
+  ]
+ },
+ {
+  "name": "Right intermediate cuneiform bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24523",
+  "first": 529842,
+  "count": 540,
+  "bounds": [
+   -0.1018,
+   0.0437,
+   0.0303,
+   -0.0819,
+   0.0667,
+   0.0512
+  ]
+ },
+ {
+  "name": "Right lacrimal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA53645",
+  "first": 530382,
+  "count": 606,
+  "bounds": [
+   -0.018,
+   1.58,
+   0.0717,
+   -0.0075,
+   1.6055,
+   0.0862
+  ]
+ },
+ {
+  "name": "Right lateral cuneiform bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24525",
+  "first": 530988,
+  "count": 750,
+  "bounds": [
+   -0.1129,
+   0.0375,
+   0.0217,
+   -0.0872,
+   0.0633,
+   0.0458
+  ]
+ },
+ {
+  "name": "Right lateral nasal cartilage",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA59512",
+  "first": 531738,
+  "count": 498,
+  "bounds": [
+   -0.0146,
+   1.5607,
+   0.0916,
+   -0.0009,
+   1.5889,
+   0.1291
+  ]
+ },
+ {
+  "name": "Right lower central secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA57142",
+  "first": 532236,
+  "count": 828,
+  "bounds": [
+   -0.0067,
+   1.5062,
+   0.081,
+   -0.0008,
+   1.5317,
+   0.0992
+  ]
+ },
+ {
+  "name": "Right lower first secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55705",
+  "first": 533064,
+  "count": 1584,
+  "bounds": [
+   -0.03,
+   1.5172,
+   0.0597,
+   -0.0177,
+   1.5369,
+   0.0748
+  ]
+ },
+ {
+  "name": "Right lower first secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55694",
+  "first": 534648,
+  "count": 1062,
+  "bounds": [
+   -0.0218,
+   1.5102,
+   0.0741,
+   -0.0138,
+   1.5327,
+   0.0881
+  ]
+ },
+ {
+  "name": "Right lower lateral secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA57140",
+  "first": 535710,
+  "count": 858,
+  "bounds": [
+   -0.0127,
+   1.5065,
+   0.0817,
+   -0.0049,
+   1.5316,
+   0.0985
+  ]
+ },
+ {
+  "name": "Right lower second secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55706",
+  "first": 536568,
+  "count": 1458,
+  "bounds": [
+   -0.0334,
+   1.5226,
+   0.047,
+   -0.0214,
+   1.5413,
+   0.0636
+  ]
+ },
+ {
+  "name": "Right lower second secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55695",
+  "first": 538026,
+  "count": 1008,
+  "bounds": [
+   -0.025,
+   1.5106,
+   0.068,
+   -0.0169,
+   1.5339,
+   0.0813
+  ]
+ },
+ {
+  "name": "Right lower secondary canine tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55686",
+  "first": 539034,
+  "count": 1056,
+  "bounds": [
+   -0.0176,
+   1.5053,
+   0.079,
+   -0.009,
+   1.5321,
+   0.0945
+  ]
+ },
+ {
+  "name": "Right lunate",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24437",
+  "first": 540090,
+  "count": 396,
+  "bounds": [
+   -0.2527,
+   0.8756,
+   0.0313,
+   -0.2362,
+   0.8879,
+   0.0476
+  ]
+ },
+ {
+  "name": "Right major alar cartilage",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA59505",
+  "first": 540486,
+  "count": 384,
+  "bounds": [
+   -0.0148,
+   1.5542,
+   0.0934,
+   -0.0011,
+   1.5687,
+   0.1285
+  ]
+ },
+ {
+  "name": "Right maxilla",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA53649",
+  "first": 540870,
+  "count": 6384,
+  "bounds": [
+   -0.0476,
+   1.5421,
+   0.0501,
+   -0.0003,
+   1.6114,
+   0.1046
+  ]
+ },
+ {
+  "name": "Right medial cuneiform bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24521",
+  "first": 547254,
+  "count": 1140,
+  "bounds": [
+   -0.0941,
+   0.0328,
+   0.0327,
+   -0.066,
+   0.0639,
+   0.0612
+  ]
+ },
+ {
+  "name": "Right nasal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA53647",
+  "first": 548394,
+  "count": 498,
+  "bounds": [
+   -0.0091,
+   1.5793,
+   0.0903,
+   -0.0008,
+   1.6113,
+   0.1115
+  ]
+ },
+ {
+  "name": "Right ninth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8364",
+  "first": 548892,
+  "count": 9090,
+  "bounds": [
+   -0.1291,
+   1.1282,
+   -0.0718,
+   -0.0159,
+   1.2635,
+   0.0563
+  ]
+ },
+ {
+  "name": "Right palatine bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA53655",
+  "first": 557982,
+  "count": 1848,
+  "bounds": [
+   -0.0287,
+   1.5486,
+   0.024,
+   0.0001,
+   1.5915,
+   0.0705
+  ]
+ },
+ {
+  "name": "Right parietal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA52788",
+  "first": 559830,
+  "count": 15600,
+  "bounds": [
+   -0.0762,
+   1.596,
+   -0.0941,
+   0.0049,
+   1.7144,
+   0.0486
+  ]
+ },
+ {
+  "name": "Right patella",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24486",
+  "first": 575430,
+  "count": 714,
+  "bounds": [
+   -0.1023,
+   0.4396,
+   0.0217,
+   -0.0606,
+   0.4789,
+   0.0434
+  ]
+ },
+ {
+  "name": "Right pisiform",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24441",
+  "first": 576144,
+  "count": 360,
+  "bounds": [
+   -0.2401,
+   0.8678,
+   0.048,
+   -0.232,
+   0.8794,
+   0.0583
+  ]
+ },
+ {
+  "name": "Right radius",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA23464",
+  "first": 576504,
+  "count": 1596,
+  "bounds": [
+   -0.2795,
+   0.8839,
+   -0.0182,
+   -0.2198,
+   1.1132,
+   0.0476
+  ]
+ },
+ {
+  "name": "Right scaphoid",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24435",
+  "first": 578100,
+  "count": 534,
+  "bounds": [
+   -0.2729,
+   0.8745,
+   0.0323,
+   -0.2493,
+   0.8899,
+   0.0474
+  ]
+ },
+ {
+  "name": "Right scapula",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA13395",
+  "first": 578634,
+  "count": 21984,
+  "bounds": [
+   -0.1664,
+   1.2621,
+   -0.0844,
+   -0.0571,
+   1.428,
+   0.0235
+  ]
+ },
+ {
+  "name": "Right sclera",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "eye",
+  "fma": "FMA58271",
+  "first": 600618,
+  "count": 5922,
+  "bounds": [
+   -0.0436,
+   1.5831,
+   0.0596,
+   -0.0173,
+   1.6093,
+   0.0841
+  ]
+ },
+ {
+  "name": "Right second costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA7886",
+  "first": 606540,
+  "count": 690,
+  "bounds": [
+   -0.0482,
+   1.3482,
+   0.0784,
+   -0.0103,
+   1.3661,
+   0.0989
+  ]
+ },
+ {
+  "name": "Right second metacarpal bone",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24466",
+  "first": 607230,
+  "count": 1194,
+  "bounds": [
+   -0.2927,
+   0.7972,
+   0.0377,
+   -0.2618,
+   0.865,
+   0.0634
+  ]
+ },
+ {
+  "name": "Right second metatarsal bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24509",
+  "first": 608424,
+  "count": 1176,
+  "bounds": [
+   -0.1213,
+   0.0118,
+   0.0431,
+   -0.0907,
+   0.0598,
+   0.108
+  ]
+ },
+ {
+  "name": "Right second rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA7882",
+  "first": 609600,
+  "count": 6708,
+  "bounds": [
+   -0.097,
+   1.3517,
+   -0.0287,
+   -0.0161,
+   1.4371,
+   0.0878
+  ]
+ },
+ {
+  "name": "Right seventh costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA8248",
+  "first": 616308,
+  "count": 2568,
+  "bounds": [
+   -0.1099,
+   1.1807,
+   0.0915,
+   -0.0045,
+   1.2646,
+   0.1339
+  ]
+ },
+ {
+  "name": "Right seventh rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8229",
+  "first": 618876,
+  "count": 12036,
+  "bounds": [
+   -0.1371,
+   1.1833,
+   -0.0748,
+   -0.0137,
+   1.3184,
+   0.1009
+  ]
+ },
+ {
+  "name": "Right sixth costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA8194",
+  "first": 630912,
+  "count": 1620,
+  "bounds": [
+   -0.0932,
+   1.2157,
+   0.1057,
+   -0.014,
+   1.2753,
+   0.1328
+  ]
+ },
+ {
+  "name": "Right sixth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8175",
+  "first": 632532,
+  "count": 12294,
+  "bounds": [
+   -0.1343,
+   1.216,
+   -0.0757,
+   -0.0148,
+   1.3438,
+   0.1142
+  ]
+ },
+ {
+  "name": "Right talus",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24482",
+  "first": 644826,
+  "count": 2112,
+  "bounds": [
+   -0.0901,
+   0.047,
+   -0.0306,
+   -0.0496,
+   0.0812,
+   0.0263
+  ]
+ },
+ {
+  "name": "Right temporal bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA52738",
+  "first": 646938,
+  "count": 5700,
+  "bounds": [
+   -0.074,
+   1.5539,
+   -0.0443,
+   -0.0127,
+   1.6296,
+   0.0544
+  ]
+ },
+ {
+  "name": "Right tenth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8445",
+  "first": 652638,
+  "count": 8184,
+  "bounds": [
+   -0.1236,
+   1.1011,
+   -0.068,
+   -0.0169,
+   1.2371,
+   0.0384
+  ]
+ },
+ {
+  "name": "Right third costal cartilage",
+  "group": "bones",
+  "region": "chest",
+  "side": "right",
+  "kind": "cartilage",
+  "fma": "FMA7913",
+  "first": 660822,
+  "count": 684,
+  "bounds": [
+   -0.0507,
+   1.3205,
+   0.0921,
+   -0.0131,
+   1.338,
+   0.1107
+  ]
+ },
+ {
+  "name": "Right third metacarpal bone",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24468",
+  "first": 661506,
+  "count": 1002,
+  "bounds": [
+   -0.2723,
+   0.799,
+   0.033,
+   -0.2525,
+   0.8633,
+   0.0634
+  ]
+ },
+ {
+  "name": "Right third metatarsal bone",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24511",
+  "first": 662508,
+  "count": 1140,
+  "bounds": [
+   -0.1336,
+   0.0117,
+   0.039,
+   -0.0983,
+   0.0544,
+   0.1015
+  ]
+ },
+ {
+  "name": "Right third rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA7909",
+  "first": 663648,
+  "count": 8700,
+  "bounds": [
+   -0.1089,
+   1.3219,
+   -0.0425,
+   -0.014,
+   1.4141,
+   0.0999
+  ]
+ },
+ {
+  "name": "Right tibia",
+  "group": "bones",
+  "region": "right leg",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24477",
+  "first": 672348,
+  "count": 3960,
+  "bounds": [
+   -0.1094,
+   0.0721,
+   -0.0272,
+   -0.0352,
+   0.452,
+   0.0355
+  ]
+ },
+ {
+  "name": "Right trapezium",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA24443",
+  "first": 676308,
+  "count": 516,
+  "bounds": [
+   -0.2817,
+   0.8641,
+   0.0384,
+   -0.265,
+   0.8838,
+   0.0553
+  ]
+ },
+ {
+  "name": "Right trapezoid",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA23725",
+  "first": 676824,
+  "count": 432,
+  "bounds": [
+   -0.2733,
+   0.861,
+   0.0343,
+   -0.2621,
+   0.8734,
+   0.0491
+  ]
+ },
+ {
+  "name": "Right twelfth rib",
+  "group": "bones",
+  "region": "bones",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA8533",
+  "first": 677256,
+  "count": 3378,
+  "bounds": [
+   -0.0865,
+   1.0895,
+   -0.0513,
+   -0.0183,
+   1.1673,
+   -0.0132
+  ]
+ },
+ {
+  "name": "Right ulna",
+  "group": "bones",
+  "region": "right arm",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA23467",
+  "first": 680634,
+  "count": 1836,
+  "bounds": [
+   -0.2472,
+   0.8833,
+   -0.0345,
+   -0.1969,
+   1.1306,
+   0.0442
+  ]
+ },
+ {
+  "name": "Right upper central secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55681",
+  "first": 682470,
+  "count": 1158,
+  "bounds": [
+   -0.0097,
+   1.5305,
+   0.0912,
+   -0.0008,
+   1.5568,
+   0.104
+  ]
+ },
+ {
+  "name": "Right upper first secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55698",
+  "first": 683628,
+  "count": 1938,
+  "bounds": [
+   -0.0311,
+   1.536,
+   0.0634,
+   -0.0196,
+   1.5604,
+   0.0748
+  ]
+ },
+ {
+  "name": "Right upper first secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55689",
+  "first": 685566,
+  "count": 1446,
+  "bounds": [
+   -0.0259,
+   1.5329,
+   0.0802,
+   -0.0164,
+   1.5612,
+   0.0882
+  ]
+ },
+ {
+  "name": "Right upper lateral secondary incisor tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55680",
+  "first": 687012,
+  "count": 1230,
+  "bounds": [
+   -0.0169,
+   1.5298,
+   0.0897,
+   -0.0073,
+   1.5587,
+   0.1009
+  ]
+ },
+ {
+  "name": "Right upper second secondary molar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55697",
+  "first": 688242,
+  "count": 1656,
+  "bounds": [
+   -0.0308,
+   1.5396,
+   0.0555,
+   -0.019,
+   1.5622,
+   0.0653
+  ]
+ },
+ {
+  "name": "Right upper second secondary premolar tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55688",
+  "first": 689898,
+  "count": 1314,
+  "bounds": [
+   -0.0289,
+   1.534,
+   0.0743,
+   -0.0196,
+   1.5599,
+   0.0818
+  ]
+ },
+ {
+  "name": "Right upper secondary canine tooth",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "tooth",
+  "fma": "FMA55798",
+  "first": 691212,
+  "count": 1248,
+  "bounds": [
+   -0.0227,
+   1.5312,
+   0.0873,
+   -0.0135,
+   1.5626,
+   0.0966
+  ]
+ },
+ {
+  "name": "Right zygomatic bone",
+  "group": "bones",
+  "region": "head",
+  "side": "right",
+  "kind": "bone",
+  "fma": "FMA52892",
+  "first": 692460,
+  "count": 1866,
+  "bounds": [
+   -0.0646,
+   1.5588,
+   0.0425,
+   -0.0332,
+   1.6148,
+   0.0821
+  ]
+ },
+ {
+  "name": "Sacrum",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA16202",
+  "first": 694326,
+  "count": 14142,
+  "bounds": [
+   -0.0595,
+   0.861,
+   -0.0866,
+   0.0582,
+   1.0053,
+   0.002
+  ]
+ },
+ {
+  "name": "Second lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA13073",
+  "first": 708468,
+  "count": 4878,
+  "bounds": [
+   -0.0404,
+   1.0706,
+   -0.045,
+   0.0391,
+   1.1179,
+   0.0354
+  ]
+ },
+ {
+  "name": "Second thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9187",
+  "first": 713346,
+  "count": 2904,
+  "bounds": [
+   -0.0356,
+   1.4047,
+   -0.0671,
+   0.0346,
+   1.4382,
+   0.0033
+  ]
+ },
+ {
+  "name": "Septal nasal cartilage",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "cartilage",
+  "fma": "FMA59503",
+  "first": 716250,
+  "count": 432,
+  "bounds": [
+   -0.0029,
+   1.5572,
+   0.0857,
+   0.0017,
+   1.591,
+   0.129
+  ]
+ },
+ {
+  "name": "Seventh cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12525",
+  "first": 716682,
+  "count": 2820,
+  "bounds": [
+   -0.033,
+   1.4428,
+   -0.058,
+   0.0319,
+   1.4699,
+   0.0107
+  ]
+ },
+ {
+  "name": "Seventh thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9968",
+  "first": 719502,
+  "count": 3834,
+  "bounds": [
+   -0.0371,
+   1.2575,
+   -0.0786,
+   0.0363,
+   1.3199,
+   -0.0123
+  ]
+ },
+ {
+  "name": "Sixth cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12524",
+  "first": 723336,
+  "count": 2844,
+  "bounds": [
+   -0.0313,
+   1.4597,
+   -0.05,
+   0.0298,
+   1.4828,
+   0.0124
+  ]
+ },
+ {
+  "name": "Sixth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9945",
+  "first": 726180,
+  "count": 3402,
+  "bounds": [
+   -0.0362,
+   1.2875,
+   -0.0781,
+   0.035,
+   1.347,
+   -0.0141
+  ]
+ },
+ {
+  "name": "Sphenoid bone",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA52736",
+  "first": 729582,
+  "count": 8964,
+  "bounds": [
+   -0.0563,
+   1.557,
+   0.0111,
+   0.055,
+   1.6266,
+   0.0657
+  ]
+ },
+ {
+  "name": "Tenth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA10037",
+  "first": 738546,
+  "count": 3942,
+  "bounds": [
+   -0.0334,
+   1.1779,
+   -0.0715,
+   0.0322,
+   1.2352,
+   0.0047
+  ]
+ },
+ {
+  "name": "Third cervical vertebra",
+  "group": "bones",
+  "region": "neck",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA12521",
+  "first": 742488,
+  "count": 2724,
+  "bounds": [
+   -0.0298,
+   1.4951,
+   -0.0412,
+   0.0285,
+   1.5239,
+   0.0085
+  ]
+ },
+ {
+  "name": "Third lumbar vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA13074",
+  "first": 745212,
+  "count": 4818,
+  "bounds": [
+   -0.0401,
+   1.0458,
+   -0.0497,
+   0.0386,
+   1.0878,
+   0.036
+  ]
+ },
+ {
+  "name": "Third thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9209",
+  "first": 750030,
+  "count": 3138,
+  "bounds": [
+   -0.033,
+   1.3805,
+   -0.078,
+   0.0317,
+   1.4199,
+   -0.0027
+  ]
+ },
+ {
+  "name": "Twelfth thoracic vertebra",
+  "group": "bones",
+  "region": "bones",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA10081",
+  "first": 753168,
+  "count": 4020,
+  "bounds": [
+   -0.0223,
+   1.1281,
+   -0.0568,
+   0.0211,
+   1.1797,
+   0.022
+  ]
+ },
+ {
+  "name": "Vomer",
+  "group": "bones",
+  "region": "head",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA9710",
+  "first": 757188,
+  "count": 6060,
+  "bounds": [
+   -0.0061,
+   1.5527,
+   0.0314,
+   0.0048,
+   1.5962,
+   0.0865
+  ]
+ },
+ {
+  "name": "Xiphoid process",
+  "group": "bones",
+  "region": "chest",
+  "side": "midline",
+  "kind": "bone",
+  "fma": "FMA7488",
+  "first": 763248,
+  "count": 1104,
+  "bounds": [
+   -0.0103,
+   1.2421,
+   0.1192,
+   0.0106,
+   1.2626,
+   0.134
+  ]
+ },
+ {
+  "name": "External intercostal muscle",
+  "group": "deep",
+  "region": "chest",
+  "side": "midline",
+  "kind": "muscle",
+  "fma": "FMA9756",
+  "first": 764352,
+  "count": 118554,
+  "bounds": [
+   0.0233,
+   1.0896,
+   -0.076,
+   0.1362,
+   1.4435,
+   0.1123
+  ]
+ },
+ {
+  "name": "First lumbrical of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37718",
+  "first": 882906,
+  "count": 594,
+  "bounds": [
+   0.0777,
+   0.0114,
+   0.0271,
+   0.1131,
+   0.0307,
+   0.1121
+  ]
+ },
+ {
+  "name": "First lumbrical of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37717",
+  "first": 883500,
+  "count": 594,
+  "bounds": [
+   -0.1131,
+   0.0114,
+   0.0271,
+   -0.0777,
+   0.0307,
+   0.1121
+  ]
+ },
+ {
+  "name": "First plantar interosseous of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37746",
+  "first": 884094,
+  "count": 642,
+  "bounds": [
+   0.1048,
+   0.0154,
+   0.0543,
+   0.1318,
+   0.039,
+   0.1038
+  ]
+ },
+ {
+  "name": "First plantar interosseous of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37745",
+  "first": 884736,
+  "count": 642,
+  "bounds": [
+   -0.1318,
+   0.0154,
+   0.0543,
+   -0.1048,
+   0.039,
+   0.1038
+  ]
+ },
+ {
+  "name": "Flexor digiti minimi brevis of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37472",
+  "first": 885378,
+  "count": 750,
+  "bounds": [
+   0.1093,
+   0.0087,
+   0.0189,
+   0.1557,
+   0.0249,
+   0.0806
+  ]
+ },
+ {
+  "name": "Flexor digiti minimi brevis of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37471",
+  "first": 886128,
+  "count": 750,
+  "bounds": [
+   -0.1557,
+   0.0087,
+   0.0189,
+   -0.1093,
+   0.0249,
+   0.0806
+  ]
+ },
+ {
+  "name": "Fourth lumbrical of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37484",
+  "first": 886878,
+  "count": 360,
+  "bounds": [
+   0.0997,
+   0.0103,
+   0.0382,
+   0.1455,
+   0.0244,
+   0.0788
+  ]
+ },
+ {
+  "name": "Fourth lumbrical of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37483",
+  "first": 887238,
+  "count": 360,
+  "bounds": [
+   -0.1455,
+   0.0103,
+   0.0382,
+   -0.0997,
+   0.0244,
+   0.0788
+  ]
+ },
+ {
+  "name": "Lateral head of left flexor hallucis brevis",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45974",
+  "first": 887598,
+  "count": 1632,
+  "bounds": [
+   0.0689,
+   0.0087,
+   0.0404,
+   0.105,
+   0.0443,
+   0.115
+  ]
+ },
+ {
+  "name": "Lateral head of right flexor hallucis brevis",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45973",
+  "first": 889230,
+  "count": 1632,
+  "bounds": [
+   -0.105,
+   0.0087,
+   0.0404,
+   -0.0689,
+   0.0443,
+   0.115
+  ]
+ },
+ {
+  "name": "Left adductor brevis",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22454",
+  "first": 890862,
+  "count": 1404,
+  "bounds": [
+   0.0231,
+   0.6798,
+   0.0004,
+   0.0985,
+   0.8767,
+   0.0472
+  ]
+ },
+ {
+  "name": "Left adductor minimus",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA43887",
+  "first": 892266,
+  "count": 1878,
+  "bounds": [
+   0.0161,
+   0.7428,
+   -0.0088,
+   0.1013,
+   0.8646,
+   0.036
+  ]
+ },
+ {
+  "name": "Left corrugator supercilii",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 894144,
+  "count": 1668,
+  "bounds": [
+   0.0089,
+   1.6054,
+   0.0936,
+   0.0315,
+   1.6242,
+   0.1006
+  ]
+ },
+ {
+  "name": "Left deep part of masseter",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 895812,
+  "count": 5964,
+  "bounds": [
+   0.0347,
+   1.5166,
+   0.0261,
+   0.0617,
+   1.582,
+   0.0608
+  ]
+ },
+ {
+  "name": "Left extensor indicis",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38526",
+  "first": 901776,
+  "count": 690,
+  "bounds": [
+   0.2295,
+   0.75,
+   0.0162,
+   0.3075,
+   0.9464,
+   0.0964
+  ]
+ },
+ {
+  "name": "Left flexor digitorum longus",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA65017",
+  "first": 902466,
+  "count": 3840,
+  "bounds": [
+   0.0394,
+   0.0066,
+   -0.0237,
+   0.1659,
+   0.3693,
+   0.1473
+  ]
+ },
+ {
+  "name": "Left flexor digitorum profundus",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38480",
+  "first": 906306,
+  "count": 4626,
+  "bounds": [
+   0.204,
+   0.7435,
+   -0.0106,
+   0.3069,
+   1.097,
+   0.1074
+  ]
+ },
+ {
+  "name": "Left flexor hallucis longus",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA65015",
+  "first": 910932,
+  "count": 2646,
+  "bounds": [
+   0.0523,
+   0.0077,
+   -0.0344,
+   0.1178,
+   0.3297,
+   0.1431
+  ]
+ },
+ {
+  "name": "Left flexor pollicis longus",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38484",
+  "first": 913578,
+  "count": 1356,
+  "bounds": [
+   0.2384,
+   0.8135,
+   0.0083,
+   0.3141,
+   1.044,
+   0.0864
+  ]
+ },
+ {
+  "name": "Left gemellus inferior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22337",
+  "first": 914934,
+  "count": 612,
+  "bounds": [
+   0.0556,
+   0.859,
+   -0.0554,
+   0.1259,
+   0.881,
+   -0.0015
+  ]
+ },
+ {
+  "name": "Left gemellus superior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22335",
+  "first": 915546,
+  "count": 378,
+  "bounds": [
+   0.0454,
+   0.8763,
+   -0.0461,
+   0.1247,
+   0.9033,
+   -0.0014
+  ]
+ },
+ {
+  "name": "Left gluteus minimus",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22333",
+  "first": 915924,
+  "count": 4026,
+  "bounds": [
+   0.0677,
+   0.8614,
+   -0.0329,
+   0.1451,
+   1.0014,
+   0.023
+  ]
+ },
+ {
+  "name": "Left iliacus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22323",
+  "first": 919950,
+  "count": 2712,
+  "bounds": [
+   0.0727,
+   0.8129,
+   -0.0328,
+   0.1273,
+   1.0361,
+   0.0499
+  ]
+ },
+ {
+  "name": "Left iliocostalis cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22745",
+  "first": 922662,
+  "count": 2946,
+  "bounds": [
+   0.0224,
+   1.318,
+   -0.0733,
+   0.0735,
+   1.4978,
+   0.0015
+  ]
+ },
+ {
+  "name": "Left iliocostalis lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22741",
+  "first": 925608,
+  "count": 15234,
+  "bounds": [
+   0.0056,
+   0.9061,
+   -0.0786,
+   0.1023,
+   1.317,
+   -0.0437
+  ]
+ },
+ {
+  "name": "Left iliocostalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22743",
+  "first": 940842,
+  "count": 8034,
+  "bounds": [
+   0.0419,
+   1.1347,
+   -0.08,
+   0.092,
+   1.4391,
+   -0.004
+  ]
+ },
+ {
+  "name": "Left inferior head of lateral pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 948876,
+  "count": 1950,
+  "bounds": [
+   0.0259,
+   1.5583,
+   0.0243,
+   0.0431,
+   1.5808,
+   0.0472
+  ]
+ },
+ {
+  "name": "Left internal oblique",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 950826,
+  "count": 12000,
+  "bounds": [
+   -0.0078,
+   0.8628,
+   -0.0365,
+   0.127,
+   1.2443,
+   0.138
+  ]
+ },
+ {
+  "name": "Left longissimus capitis",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22756",
+  "first": 962826,
+  "count": 2166,
+  "bounds": [
+   0.0241,
+   1.4128,
+   -0.0439,
+   0.06,
+   1.5781,
+   -0.0004
+  ]
+ },
+ {
+  "name": "Left longissimus cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22758",
+  "first": 964992,
+  "count": 2700,
+  "bounds": [
+   0.0199,
+   1.33,
+   -0.0662,
+   0.0398,
+   1.5257,
+   0.0004
+  ]
+ },
+ {
+  "name": "Left longissimus thoracis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22753",
+  "first": 967692,
+  "count": 14358,
+  "bounds": [
+   0.0,
+   0.925,
+   -0.0795,
+   0.0687,
+   1.4485,
+   -0.0087
+  ]
+ },
+ {
+  "name": "Left medial pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 982050,
+  "count": 2976,
+  "bounds": [
+   0.0147,
+   1.53,
+   0.028,
+   0.0369,
+   1.5793,
+   0.0585
+  ]
+ },
+ {
+  "name": "Left multifidus cervicis",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 985026,
+  "count": 4170,
+  "bounds": [
+   0.0021,
+   1.4439,
+   -0.03,
+   0.0261,
+   1.5419,
+   -0.0073
+  ]
+ },
+ {
+  "name": "Left multifidus lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 989196,
+  "count": 8460,
+  "bounds": [
+   0.0034,
+   0.9962,
+   -0.0485,
+   0.0461,
+   1.1576,
+   -0.0115
+  ]
+ },
+ {
+  "name": "Left multifidus thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 997656,
+  "count": 11706,
+  "bounds": [
+   0.0021,
+   1.1475,
+   -0.0757,
+   0.0283,
+   1.4553,
+   -0.0254
+  ]
+ },
+ {
+  "name": "Left obliquus capitis inferior",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32537",
+  "first": 1009362,
+  "count": 1002,
+  "bounds": [
+   0.0006,
+   1.514,
+   -0.0417,
+   0.0426,
+   1.547,
+   -0.0061
+  ]
+ },
+ {
+  "name": "Left obliquus capitis superior",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32535",
+  "first": 1010364,
+  "count": 1332,
+  "bounds": [
+   0.0291,
+   1.5451,
+   -0.0588,
+   0.0426,
+   1.5696,
+   -0.0085
+  ]
+ },
+ {
+  "name": "Left obturator externus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22327",
+  "first": 1011696,
+  "count": 858,
+  "bounds": [
+   0.0246,
+   0.8455,
+   -0.0238,
+   0.1284,
+   0.8747,
+   0.0302
+  ]
+ },
+ {
+  "name": "Left obturator internus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22325",
+  "first": 1012554,
+  "count": 2364,
+  "bounds": [
+   0.0219,
+   0.8511,
+   -0.05,
+   0.1191,
+   0.9057,
+   0.0278
+  ]
+ },
+ {
+  "name": "Left opponens pollicis",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37391",
+  "first": 1014918,
+  "count": 900,
+  "bounds": [
+   0.2582,
+   0.8516,
+   0.051,
+   0.3052,
+   0.8839,
+   0.0694
+  ]
+ },
+ {
+  "name": "Left pectoralis minor",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13376",
+  "first": 1015818,
+  "count": 9072,
+  "bounds": [
+   0.0698,
+   1.2598,
+   0.0007,
+   0.1301,
+   1.4037,
+   0.0937
+  ]
+ },
+ {
+  "name": "Left piriformis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22341",
+  "first": 1024890,
+  "count": 1044,
+  "bounds": [
+   0.0257,
+   0.8842,
+   -0.0672,
+   0.1369,
+   0.9505,
+   -0.0073
+  ]
+ },
+ {
+  "name": "Left plantaris",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22561",
+  "first": 1025934,
+  "count": 2406,
+  "bounds": [
+   0.0391,
+   0.0247,
+   -0.0429,
+   0.1006,
+   0.5339,
+   0.0195
+  ]
+ },
+ {
+  "name": "Left popliteus",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22592",
+  "first": 1028340,
+  "count": 822,
+  "bounds": [
+   0.0566,
+   0.34,
+   -0.0317,
+   0.1095,
+   0.4847,
+   0.0139
+  ]
+ },
+ {
+  "name": "Left pronator quadratus",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38455",
+  "first": 1029162,
+  "count": 1734,
+  "bounds": [
+   0.2263,
+   0.8986,
+   0.023,
+   0.2717,
+   0.9486,
+   0.0469
+  ]
+ },
+ {
+  "name": "Left psoas major",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22343",
+  "first": 1030896,
+  "count": 4704,
+  "bounds": [
+   0.0075,
+   0.8136,
+   -0.0262,
+   0.1137,
+   1.1769,
+   0.0403
+  ]
+ },
+ {
+  "name": "Left quadratus femoris",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22339",
+  "first": 1035600,
+  "count": 1140,
+  "bounds": [
+   0.0566,
+   0.8218,
+   -0.0367,
+   0.1272,
+   0.868,
+   -0.0214
+  ]
+ },
+ {
+  "name": "Left quadratus lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1036740,
+  "count": 8496,
+  "bounds": [
+   0.0177,
+   0.9435,
+   -0.0571,
+   0.0691,
+   1.1499,
+   -0.0119
+  ]
+ },
+ {
+  "name": "Left rectus capitis posterior major",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32531",
+  "first": 1045236,
+  "count": 1500,
+  "bounds": [
+   0.0,
+   1.5187,
+   -0.0547,
+   0.0364,
+   1.5667,
+   -0.0289
+  ]
+ },
+ {
+  "name": "Left rectus capitis posterior minor",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32533",
+  "first": 1046736,
+  "count": 822,
+  "bounds": [
+   0.0,
+   1.5435,
+   -0.0619,
+   0.0242,
+   1.5702,
+   -0.0362
+  ]
+ },
+ {
+  "name": "Left rhomboid major",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13382",
+  "first": 1047558,
+  "count": 6912,
+  "bounds": [
+   0.0,
+   1.2663,
+   -0.0854,
+   0.0894,
+   1.4398,
+   -0.0572
+  ]
+ },
+ {
+  "name": "Left rhomboid minor",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13384",
+  "first": 1054470,
+  "count": 2112,
+  "bounds": [
+   0.0,
+   1.3589,
+   -0.0745,
+   0.0617,
+   1.4656,
+   -0.0432
+  ]
+ },
+ {
+  "name": "Left rotatores",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1056582,
+  "count": 12000,
+  "bounds": [
+   0.0005,
+   0.8881,
+   -0.078,
+   0.0386,
+   1.5236,
+   -0.0125
+  ]
+ },
+ {
+  "name": "Left scalenus anterior",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13393",
+  "first": 1068582,
+  "count": 2490,
+  "bounds": [
+   0.021,
+   1.4124,
+   -0.0004,
+   0.0549,
+   1.4991,
+   0.0175
+  ]
+ },
+ {
+  "name": "Left scalenus medius",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13391",
+  "first": 1071072,
+  "count": 3900,
+  "bounds": [
+   0.0209,
+   1.4213,
+   -0.0079,
+   0.0543,
+   1.5266,
+   0.0067
+  ]
+ },
+ {
+  "name": "Left scalenus posterior",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13389",
+  "first": 1074972,
+  "count": 2640,
+  "bounds": [
+   0.0236,
+   1.4195,
+   -0.0232,
+   0.0728,
+   1.4811,
+   0.0021
+  ]
+ },
+ {
+  "name": "Left semispinalis capitis",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22877",
+  "first": 1077612,
+  "count": 1800,
+  "bounds": [
+   0.0034,
+   1.4533,
+   -0.0647,
+   0.0429,
+   1.5727,
+   -0.0105
+  ]
+ },
+ {
+  "name": "Left semispinalis cervicis",
+  "group": "deep",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22875",
+  "first": 1079412,
+  "count": 3258,
+  "bounds": [
+   0.0,
+   1.3594,
+   -0.0607,
+   0.0297,
+   1.508,
+   -0.0148
+  ]
+ },
+ {
+  "name": "Left semispinalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22873",
+  "first": 1082670,
+  "count": 4914,
+  "bounds": [
+   0.0,
+   1.1603,
+   -0.0771,
+   0.0329,
+   1.4363,
+   -0.0349
+  ]
+ },
+ {
+  "name": "Left serratus posterior inferior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13406",
+  "first": 1087584,
+  "count": 12636,
+  "bounds": [
+   0.0,
+   1.0476,
+   -0.078,
+   0.1062,
+   1.2101,
+   -0.0371
+  ]
+ },
+ {
+  "name": "Left serratus posterior superior",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13404",
+  "first": 1100220,
+  "count": 8688,
+  "bounds": [
+   0.0,
+   1.3325,
+   -0.0688,
+   0.1031,
+   1.4636,
+   -0.0056
+  ]
+ },
+ {
+  "name": "Left spinalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22780",
+  "first": 1108908,
+  "count": 7098,
+  "bounds": [
+   0.0,
+   1.0524,
+   -0.082,
+   0.012,
+   1.4129,
+   -0.0305
+  ]
+ },
+ {
+  "name": "Left splenius cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22727",
+  "first": 1116006,
+  "count": 6000,
+  "bounds": [
+   0.0,
+   1.2953,
+   -0.0836,
+   0.0412,
+   1.5495,
+   -0.0021
+  ]
+ },
+ {
+  "name": "Left subclavius",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13411",
+  "first": 1122006,
+  "count": 1572,
+  "bounds": [
+   0.0343,
+   1.3895,
+   -0.0052,
+   0.1047,
+   1.4209,
+   0.0556
+  ]
+ },
+ {
+  "name": "Left subscapularis",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13415",
+  "first": 1123578,
+  "count": 1398,
+  "bounds": [
+   0.0632,
+   1.2736,
+   -0.0766,
+   0.1661,
+   1.4022,
+   0.0205
+  ]
+ },
+ {
+  "name": "Left superior head of lateral pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1124976,
+  "count": 1356,
+  "bounds": [
+   0.0219,
+   1.5726,
+   0.0267,
+   0.0429,
+   1.5873,
+   0.0491
+  ]
+ },
+ {
+  "name": "Left supinator",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38514",
+  "first": 1126332,
+  "count": 2982,
+  "bounds": [
+   0.2224,
+   1.0114,
+   -0.0231,
+   0.2541,
+   1.1345,
+   0.0111
+  ]
+ },
+ {
+  "name": "Left supraspinatus",
+  "group": "deep",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32545",
+  "first": 1129314,
+  "count": 834,
+  "bounds": [
+   0.0639,
+   1.3856,
+   -0.0663,
+   0.1873,
+   1.4183,
+   0.0118
+  ]
+ },
+ {
+  "name": "Left tibialis posterior",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA65019",
+  "first": 1130148,
+  "count": 4854,
+  "bounds": [
+   0.0427,
+   0.0355,
+   -0.0199,
+   0.1049,
+   0.4137,
+   0.0535
+  ]
+ },
+ {
+  "name": "Left transversus abdominis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1135002,
+  "count": 12000,
+  "bounds": [
+   -0.0036,
+   0.8545,
+   -0.0465,
+   0.133,
+   1.2651,
+   0.1207
+  ]
+ },
+ {
+  "name": "Left vastus intermedius",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38935",
+  "first": 1147002,
+  "count": 4086,
+  "bounds": [
+   0.0762,
+   0.4208,
+   -0.0028,
+   0.1328,
+   0.8479,
+   0.0558
+  ]
+ },
+ {
+  "name": "Medial head of left flexor hallucis brevis",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45972",
+  "first": 1151088,
+  "count": 948,
+  "bounds": [
+   0.0681,
+   0.014,
+   0.039,
+   0.0959,
+   0.0468,
+   0.1151
+  ]
+ },
+ {
+  "name": "Medial head of right flexor hallucis brevis",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45971",
+  "first": 1152036,
+  "count": 948,
+  "bounds": [
+   -0.0959,
+   0.014,
+   0.039,
+   -0.0681,
+   0.0468,
+   0.1151
+  ]
+ },
+ {
+  "name": "Oblique head of left adductor hallucis",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA46019",
+  "first": 1152984,
+  "count": 1008,
+  "bounds": [
+   0.0953,
+   0.0124,
+   0.0279,
+   0.1131,
+   0.0414,
+   0.0942
+  ]
+ },
+ {
+  "name": "Oblique head of left adductor pollicis",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA46122",
+  "first": 1153992,
+  "count": 624,
+  "bounds": [
+   0.2566,
+   0.8406,
+   0.0439,
+   0.2991,
+   0.8679,
+   0.0663
+  ]
+ },
+ {
+  "name": "Oblique head of right adductor hallucis",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA46018",
+  "first": 1154616,
+  "count": 1008,
+  "bounds": [
+   -0.1131,
+   0.0124,
+   0.0279,
+   -0.0953,
+   0.0414,
+   0.0942
+  ]
+ },
+ {
+  "name": "Oblique head of right adductor pollicis",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA46121",
+  "first": 1155624,
+  "count": 624,
+  "bounds": [
+   -0.2991,
+   0.8406,
+   0.0439,
+   -0.2566,
+   0.8679,
+   0.0663
+  ]
+ },
+ {
+  "name": "Opponens digiti minimi of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA86035",
+  "first": 1156248,
+  "count": 360,
+  "bounds": [
+   0.1097,
+   0.0137,
+   0.0198,
+   0.139,
+   0.0248,
+   0.0564
+  ]
+ },
+ {
+  "name": "Opponens digiti minimi of left hand",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37401",
+  "first": 1156608,
+  "count": 456,
+  "bounds": [
+   0.2313,
+   0.823,
+   0.05,
+   0.2454,
+   0.8686,
+   0.0635
+  ]
+ },
+ {
+  "name": "Opponens digiti minimi of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA86034",
+  "first": 1157064,
+  "count": 360,
+  "bounds": [
+   -0.139,
+   0.0137,
+   0.0198,
+   -0.1097,
+   0.0248,
+   0.0564
+  ]
+ },
+ {
+  "name": "Opponens digiti minimi of right hand",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37400",
+  "first": 1157424,
+  "count": 456,
+  "bounds": [
+   -0.2454,
+   0.823,
+   0.05,
+   -0.2313,
+   0.8686,
+   0.0635
+  ]
+ },
+ {
+  "name": "Right adductor brevis",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22452",
+  "first": 1157880,
+  "count": 1404,
+  "bounds": [
+   -0.0985,
+   0.6798,
+   0.0004,
+   -0.0231,
+   0.8767,
+   0.0472
+  ]
+ },
+ {
+  "name": "Right adductor minimus",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA43886",
+  "first": 1159284,
+  "count": 1878,
+  "bounds": [
+   -0.1013,
+   0.7428,
+   -0.0088,
+   -0.0161,
+   0.8646,
+   0.036
+  ]
+ },
+ {
+  "name": "Right corrugator supercilii",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1161162,
+  "count": 1668,
+  "bounds": [
+   -0.0315,
+   1.6054,
+   0.0936,
+   -0.0089,
+   1.6242,
+   0.1006
+  ]
+ },
+ {
+  "name": "Right deep part of masseter",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1162830,
+  "count": 5964,
+  "bounds": [
+   -0.0617,
+   1.5166,
+   0.0261,
+   -0.0347,
+   1.582,
+   0.0608
+  ]
+ },
+ {
+  "name": "Right extensor indicis",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38525",
+  "first": 1168794,
+  "count": 690,
+  "bounds": [
+   -0.3075,
+   0.75,
+   0.0162,
+   -0.2295,
+   0.9464,
+   0.0964
+  ]
+ },
+ {
+  "name": "Right flexor digitorum longus",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA65016",
+  "first": 1169484,
+  "count": 3840,
+  "bounds": [
+   -0.1659,
+   0.0066,
+   -0.0237,
+   -0.0394,
+   0.3693,
+   0.1473
+  ]
+ },
+ {
+  "name": "Right flexor digitorum profundus",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38479",
+  "first": 1173324,
+  "count": 4626,
+  "bounds": [
+   -0.3069,
+   0.7435,
+   -0.0106,
+   -0.204,
+   1.097,
+   0.1074
+  ]
+ },
+ {
+  "name": "Right flexor hallucis longus",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA65014",
+  "first": 1177950,
+  "count": 2646,
+  "bounds": [
+   -0.1178,
+   0.0077,
+   -0.0344,
+   -0.0523,
+   0.3297,
+   0.1431
+  ]
+ },
+ {
+  "name": "Right flexor pollicis longus",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38482",
+  "first": 1180596,
+  "count": 1356,
+  "bounds": [
+   -0.3141,
+   0.8135,
+   0.0083,
+   -0.2384,
+   1.044,
+   0.0864
+  ]
+ },
+ {
+  "name": "Right gemellus inferior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22336",
+  "first": 1181952,
+  "count": 612,
+  "bounds": [
+   -0.1259,
+   0.859,
+   -0.0554,
+   -0.0556,
+   0.881,
+   -0.0015
+  ]
+ },
+ {
+  "name": "Right gemellus superior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22334",
+  "first": 1182564,
+  "count": 378,
+  "bounds": [
+   -0.1247,
+   0.8763,
+   -0.0461,
+   -0.0454,
+   0.9033,
+   -0.0014
+  ]
+ },
+ {
+  "name": "Right gluteus minimus",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22332",
+  "first": 1182942,
+  "count": 4026,
+  "bounds": [
+   -0.1451,
+   0.8614,
+   -0.0329,
+   -0.0677,
+   1.0014,
+   0.023
+  ]
+ },
+ {
+  "name": "Right iliacus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22322",
+  "first": 1186968,
+  "count": 2712,
+  "bounds": [
+   -0.1273,
+   0.8129,
+   -0.0328,
+   -0.0727,
+   1.0361,
+   0.0499
+  ]
+ },
+ {
+  "name": "Right iliocostalis cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22744",
+  "first": 1189680,
+  "count": 2946,
+  "bounds": [
+   -0.0735,
+   1.318,
+   -0.0733,
+   -0.0224,
+   1.4978,
+   0.0015
+  ]
+ },
+ {
+  "name": "Right iliocostalis lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22740",
+  "first": 1192626,
+  "count": 15234,
+  "bounds": [
+   -0.1023,
+   0.9061,
+   -0.0786,
+   -0.0056,
+   1.317,
+   -0.0437
+  ]
+ },
+ {
+  "name": "Right iliocostalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22742",
+  "first": 1207860,
+  "count": 8034,
+  "bounds": [
+   -0.092,
+   1.1347,
+   -0.08,
+   -0.0419,
+   1.4391,
+   -0.004
+  ]
+ },
+ {
+  "name": "Right inferior head of lateral pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1215894,
+  "count": 1950,
+  "bounds": [
+   -0.0431,
+   1.5583,
+   0.0243,
+   -0.0259,
+   1.5808,
+   0.0472
+  ]
+ },
+ {
+  "name": "Right internal oblique",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1217844,
+  "count": 12000,
+  "bounds": [
+   -0.127,
+   0.8628,
+   -0.0365,
+   0.0078,
+   1.2443,
+   0.138
+  ]
+ },
+ {
+  "name": "Right longissimus capitis",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22754",
+  "first": 1229844,
+  "count": 2166,
+  "bounds": [
+   -0.06,
+   1.4128,
+   -0.0439,
+   -0.0241,
+   1.5781,
+   -0.0004
+  ]
+ },
+ {
+  "name": "Right longissimus cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22757",
+  "first": 1232010,
+  "count": 2700,
+  "bounds": [
+   -0.0398,
+   1.33,
+   -0.0662,
+   -0.0199,
+   1.5257,
+   0.0004
+  ]
+ },
+ {
+  "name": "Right longissimus thoracis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22751",
+  "first": 1234710,
+  "count": 14358,
+  "bounds": [
+   -0.0687,
+   0.925,
+   -0.0795,
+   0.0,
+   1.4485,
+   -0.0087
+  ]
+ },
+ {
+  "name": "Right medial pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1249068,
+  "count": 2976,
+  "bounds": [
+   -0.0369,
+   1.53,
+   0.028,
+   -0.0147,
+   1.5793,
+   0.0585
+  ]
+ },
+ {
+  "name": "Right multifidus cervicis",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1252044,
+  "count": 4170,
+  "bounds": [
+   -0.0261,
+   1.4439,
+   -0.03,
+   -0.0021,
+   1.5419,
+   -0.0073
+  ]
+ },
+ {
+  "name": "Right multifidus lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1256214,
+  "count": 8460,
+  "bounds": [
+   -0.0461,
+   0.9962,
+   -0.0485,
+   -0.0034,
+   1.1576,
+   -0.0115
+  ]
+ },
+ {
+  "name": "Right multifidus thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1264674,
+  "count": 11706,
+  "bounds": [
+   -0.0283,
+   1.1475,
+   -0.0757,
+   -0.0021,
+   1.4553,
+   -0.0254
+  ]
+ },
+ {
+  "name": "Right obliquus capitis inferior",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32536",
+  "first": 1276380,
+  "count": 1002,
+  "bounds": [
+   -0.0426,
+   1.514,
+   -0.0417,
+   -0.0006,
+   1.547,
+   -0.0061
+  ]
+ },
+ {
+  "name": "Right obliquus capitis superior",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32534",
+  "first": 1277382,
+  "count": 1332,
+  "bounds": [
+   -0.0426,
+   1.5451,
+   -0.0588,
+   -0.0291,
+   1.5696,
+   -0.0085
+  ]
+ },
+ {
+  "name": "Right obturator externus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22326",
+  "first": 1278714,
+  "count": 858,
+  "bounds": [
+   -0.1284,
+   0.8455,
+   -0.0238,
+   -0.0246,
+   0.8747,
+   0.0302
+  ]
+ },
+ {
+  "name": "Right obturator internus",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22324",
+  "first": 1279572,
+  "count": 2364,
+  "bounds": [
+   -0.1191,
+   0.8511,
+   -0.05,
+   -0.0219,
+   0.9057,
+   0.0278
+  ]
+ },
+ {
+  "name": "Right opponens pollicis",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37390",
+  "first": 1281936,
+  "count": 900,
+  "bounds": [
+   -0.3052,
+   0.8516,
+   0.051,
+   -0.2582,
+   0.8839,
+   0.0694
+  ]
+ },
+ {
+  "name": "Right pectoralis minor",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13375",
+  "first": 1282836,
+  "count": 9072,
+  "bounds": [
+   -0.1301,
+   1.2598,
+   0.0007,
+   -0.0698,
+   1.4037,
+   0.0937
+  ]
+ },
+ {
+  "name": "Right piriformis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22340",
+  "first": 1291908,
+  "count": 1044,
+  "bounds": [
+   -0.1369,
+   0.8842,
+   -0.0672,
+   -0.0257,
+   0.9505,
+   -0.0073
+  ]
+ },
+ {
+  "name": "Right plantaris",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22560",
+  "first": 1292952,
+  "count": 2406,
+  "bounds": [
+   -0.1006,
+   0.0247,
+   -0.0429,
+   -0.0391,
+   0.5339,
+   0.0195
+  ]
+ },
+ {
+  "name": "Right popliteus",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22591",
+  "first": 1295358,
+  "count": 822,
+  "bounds": [
+   -0.1095,
+   0.34,
+   -0.0317,
+   -0.0566,
+   0.4847,
+   0.0139
+  ]
+ },
+ {
+  "name": "Right pronator quadratus",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38454",
+  "first": 1296180,
+  "count": 1734,
+  "bounds": [
+   -0.2717,
+   0.8986,
+   0.023,
+   -0.2263,
+   0.9486,
+   0.0469
+  ]
+ },
+ {
+  "name": "Right psoas major",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22342",
+  "first": 1297914,
+  "count": 4704,
+  "bounds": [
+   -0.1137,
+   0.8136,
+   -0.0262,
+   -0.0075,
+   1.1769,
+   0.0403
+  ]
+ },
+ {
+  "name": "Right quadratus femoris",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22338",
+  "first": 1302618,
+  "count": 1140,
+  "bounds": [
+   -0.1272,
+   0.8218,
+   -0.0367,
+   -0.0566,
+   0.868,
+   -0.0214
+  ]
+ },
+ {
+  "name": "Right quadratus lumborum",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1303758,
+  "count": 8496,
+  "bounds": [
+   -0.0691,
+   0.9435,
+   -0.0571,
+   -0.0177,
+   1.1499,
+   -0.0119
+  ]
+ },
+ {
+  "name": "Right rectus capitis posterior major",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32530",
+  "first": 1312254,
+  "count": 1500,
+  "bounds": [
+   -0.0364,
+   1.5187,
+   -0.0547,
+   0.0,
+   1.5667,
+   -0.0289
+  ]
+ },
+ {
+  "name": "Right rectus capitis posterior minor",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32532",
+  "first": 1313754,
+  "count": 822,
+  "bounds": [
+   -0.0242,
+   1.5435,
+   -0.0619,
+   0.0,
+   1.5702,
+   -0.0362
+  ]
+ },
+ {
+  "name": "Right rhomboid major",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13381",
+  "first": 1314576,
+  "count": 6912,
+  "bounds": [
+   -0.0894,
+   1.2663,
+   -0.0854,
+   0.0,
+   1.4398,
+   -0.0572
+  ]
+ },
+ {
+  "name": "Right rhomboid minor",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13383",
+  "first": 1321488,
+  "count": 2112,
+  "bounds": [
+   -0.0617,
+   1.3589,
+   -0.0745,
+   0.0,
+   1.4656,
+   -0.0432
+  ]
+ },
+ {
+  "name": "Right rotatores",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1323600,
+  "count": 12000,
+  "bounds": [
+   -0.0386,
+   0.8881,
+   -0.078,
+   -0.0005,
+   1.5236,
+   -0.0125
+  ]
+ },
+ {
+  "name": "Right scalenus anterior",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13392",
+  "first": 1335600,
+  "count": 2490,
+  "bounds": [
+   -0.0549,
+   1.4124,
+   -0.0004,
+   -0.021,
+   1.4991,
+   0.0175
+  ]
+ },
+ {
+  "name": "Right scalenus medius",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13390",
+  "first": 1338090,
+  "count": 3900,
+  "bounds": [
+   -0.0543,
+   1.4213,
+   -0.0079,
+   -0.0209,
+   1.5266,
+   0.0067
+  ]
+ },
+ {
+  "name": "Right scalenus posterior",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13388",
+  "first": 1341990,
+  "count": 2640,
+  "bounds": [
+   -0.0728,
+   1.4195,
+   -0.0232,
+   -0.0236,
+   1.4811,
+   0.0021
+  ]
+ },
+ {
+  "name": "Right semispinalis capitis",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22876",
+  "first": 1344630,
+  "count": 1800,
+  "bounds": [
+   -0.0429,
+   1.4533,
+   -0.0647,
+   -0.0034,
+   1.5727,
+   -0.0105
+  ]
+ },
+ {
+  "name": "Right semispinalis cervicis",
+  "group": "deep",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22874",
+  "first": 1346430,
+  "count": 3258,
+  "bounds": [
+   -0.0297,
+   1.3594,
+   -0.0607,
+   0.0,
+   1.508,
+   -0.0148
+  ]
+ },
+ {
+  "name": "Right semispinalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22872",
+  "first": 1349688,
+  "count": 4914,
+  "bounds": [
+   -0.0329,
+   1.1603,
+   -0.0771,
+   0.0,
+   1.4363,
+   -0.0349
+  ]
+ },
+ {
+  "name": "Right serratus posterior inferior",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13405",
+  "first": 1354602,
+  "count": 12636,
+  "bounds": [
+   -0.1062,
+   1.0476,
+   -0.078,
+   0.0,
+   1.2101,
+   -0.0371
+  ]
+ },
+ {
+  "name": "Right serratus posterior superior",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13403",
+  "first": 1367238,
+  "count": 8688,
+  "bounds": [
+   -0.1031,
+   1.3325,
+   -0.0688,
+   0.0,
+   1.4636,
+   -0.0056
+  ]
+ },
+ {
+  "name": "Right spinalis thoracis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22779",
+  "first": 1375926,
+  "count": 7098,
+  "bounds": [
+   -0.012,
+   1.0524,
+   -0.082,
+   0.0,
+   1.4129,
+   -0.0305
+  ]
+ },
+ {
+  "name": "Right splenius cervicis",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22726",
+  "first": 1383024,
+  "count": 6000,
+  "bounds": [
+   -0.0412,
+   1.2953,
+   -0.0836,
+   0.0,
+   1.5495,
+   -0.0021
+  ]
+ },
+ {
+  "name": "Right subclavius",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13412",
+  "first": 1389024,
+  "count": 1572,
+  "bounds": [
+   -0.1047,
+   1.3895,
+   -0.0052,
+   -0.0343,
+   1.4209,
+   0.0556
+  ]
+ },
+ {
+  "name": "Right subscapularis",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13414",
+  "first": 1390596,
+  "count": 1398,
+  "bounds": [
+   -0.1661,
+   1.2736,
+   -0.0766,
+   -0.0632,
+   1.4022,
+   0.0205
+  ]
+ },
+ {
+  "name": "Right superior head of lateral pterygoid",
+  "group": "deep",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1391994,
+  "count": 1356,
+  "bounds": [
+   -0.0429,
+   1.5726,
+   0.0267,
+   -0.0219,
+   1.5873,
+   0.0491
+  ]
+ },
+ {
+  "name": "Right supinator",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38513",
+  "first": 1393350,
+  "count": 2982,
+  "bounds": [
+   -0.2541,
+   1.0114,
+   -0.0231,
+   -0.2224,
+   1.1345,
+   0.0111
+  ]
+ },
+ {
+  "name": "Right supraspinatus",
+  "group": "deep",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32544",
+  "first": 1396332,
+  "count": 834,
+  "bounds": [
+   -0.1873,
+   1.3856,
+   -0.0663,
+   -0.0639,
+   1.4183,
+   0.0118
+  ]
+ },
+ {
+  "name": "Right tibialis posterior",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA65018",
+  "first": 1397166,
+  "count": 4854,
+  "bounds": [
+   -0.1049,
+   0.0355,
+   -0.0199,
+   -0.0427,
+   0.4137,
+   0.0535
+  ]
+ },
+ {
+  "name": "Right transversus abdominis",
+  "group": "deep",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1402020,
+  "count": 12000,
+  "bounds": [
+   -0.133,
+   0.8545,
+   -0.0465,
+   0.0036,
+   1.2651,
+   0.1207
+  ]
+ },
+ {
+  "name": "Right vastus intermedius",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38934",
+  "first": 1414020,
+  "count": 4086,
+  "bounds": [
+   -0.1328,
+   0.4208,
+   -0.0028,
+   -0.0762,
+   0.8479,
+   0.0558
+  ]
+ },
+ {
+  "name": "Second lumbrical of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37720",
+  "first": 1418106,
+  "count": 360,
+  "bounds": [
+   0.0885,
+   0.0105,
+   0.0425,
+   0.1292,
+   0.0247,
+   0.1051
+  ]
+ },
+ {
+  "name": "Second lumbrical of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37719",
+  "first": 1418466,
+  "count": 360,
+  "bounds": [
+   -0.1292,
+   0.0105,
+   0.0425,
+   -0.0885,
+   0.0247,
+   0.1051
+  ]
+ },
+ {
+  "name": "Second plantar interosseous of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37744",
+  "first": 1418826,
+  "count": 606,
+  "bounds": [
+   0.1111,
+   0.0159,
+   0.0472,
+   0.1384,
+   0.0361,
+   0.0941
+  ]
+ },
+ {
+  "name": "Second plantar interosseous of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37743",
+  "first": 1419432,
+  "count": 606,
+  "bounds": [
+   -0.1384,
+   0.0159,
+   0.0472,
+   -0.1111,
+   0.0361,
+   0.0941
+  ]
+ },
+ {
+  "name": "Set of palmar interossei of left hand",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA42403",
+  "first": 1420038,
+  "count": 906,
+  "bounds": [
+   0.2346,
+   0.7992,
+   0.045,
+   0.2811,
+   0.8451,
+   0.067
+  ]
+ },
+ {
+  "name": "Set of palmar interossei of right hand",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA42402",
+  "first": 1420944,
+  "count": 906,
+  "bounds": [
+   -0.2811,
+   0.7992,
+   0.045,
+   -0.2346,
+   0.8451,
+   0.067
+  ]
+ },
+ {
+  "name": "Short head of left biceps femoris",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45892",
+  "first": 1421850,
+  "count": 1656,
+  "bounds": [
+   0.0807,
+   0.4062,
+   -0.0284,
+   0.1168,
+   0.7247,
+   0.0079
+  ]
+ },
+ {
+  "name": "Short head of right biceps femoris",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45891",
+  "first": 1423506,
+  "count": 1656,
+  "bounds": [
+   -0.1168,
+   0.4062,
+   -0.0284,
+   -0.0807,
+   0.7247,
+   0.0079
+  ]
+ },
+ {
+  "name": "Third lumbrical of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37486",
+  "first": 1425162,
+  "count": 360,
+  "bounds": [
+   0.094,
+   0.0101,
+   0.0396,
+   0.1356,
+   0.0243,
+   0.0929
+  ]
+ },
+ {
+  "name": "Third lumbrical of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37485",
+  "first": 1425522,
+  "count": 360,
+  "bounds": [
+   -0.1356,
+   0.0101,
+   0.0396,
+   -0.094,
+   0.0243,
+   0.0929
+  ]
+ },
+ {
+  "name": "Third plantar interosseous of left foot",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37742",
+  "first": 1425882,
+  "count": 738,
+  "bounds": [
+   0.1135,
+   0.0137,
+   0.0362,
+   0.1538,
+   0.0278,
+   0.0801
+  ]
+ },
+ {
+  "name": "Third plantar interosseous of right foot",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37741",
+  "first": 1426620,
+  "count": 738,
+  "bounds": [
+   -0.1538,
+   0.0137,
+   0.0362,
+   -0.1135,
+   0.0278,
+   0.0801
+  ]
+ },
+ {
+  "name": "Transverse head of left adductor hallucis",
+  "group": "deep",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA46021",
+  "first": 1427358,
+  "count": 768,
+  "bounds": [
+   0.0983,
+   0.0125,
+   0.0686,
+   0.1401,
+   0.0197,
+   0.0996
+  ]
+ },
+ {
+  "name": "Transverse head of left adductor pollicis",
+  "group": "deep",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA46124",
+  "first": 1428126,
+  "count": 720,
+  "bounds": [
+   0.2586,
+   0.8168,
+   0.0449,
+   0.2972,
+   0.8548,
+   0.0666
+  ]
+ },
+ {
+  "name": "Transverse head of right adductor hallucis",
+  "group": "deep",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA46020",
+  "first": 1428846,
+  "count": 768,
+  "bounds": [
+   -0.1401,
+   0.0125,
+   0.0686,
+   -0.0983,
+   0.0197,
+   0.0996
+  ]
+ },
+ {
+  "name": "Transverse head of right adductor pollicis",
+  "group": "deep",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA46123",
+  "first": 1429614,
+  "count": 720,
+  "bounds": [
+   -0.2972,
+   0.8168,
+   0.0449,
+   -0.2586,
+   0.8548,
+   0.0666
+  ]
+ },
+ {
+  "name": "Abdominal part of left pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45875",
+  "first": 1430334,
+  "count": 2070,
+  "bounds": [
+   0.047,
+   1.1818,
+   0.0009,
+   0.1818,
+   1.357,
+   0.1355
+  ]
+ },
+ {
+  "name": "Abdominal part of right pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45874",
+  "first": 1432404,
+  "count": 2070,
+  "bounds": [
+   -0.1818,
+   1.1818,
+   0.0009,
+   -0.047,
+   1.357,
+   0.1355
+  ]
+ },
+ {
+  "name": "Abductor digiti minimi of left foot",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37464",
+  "first": 1434474,
+  "count": 1698,
+  "bounds": [
+   0.0606,
+   0.0082,
+   -0.0362,
+   0.1553,
+   0.0273,
+   0.0743
+  ]
+ },
+ {
+  "name": "Abductor digiti minimi of left hand",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37397",
+  "first": 1436172,
+  "count": 672,
+  "bounds": [
+   0.2197,
+   0.8072,
+   0.0492,
+   0.241,
+   0.8727,
+   0.0707
+  ]
+ },
+ {
+  "name": "Abductor digiti minimi of right foot",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37463",
+  "first": 1436844,
+  "count": 1698,
+  "bounds": [
+   -0.1553,
+   0.0082,
+   -0.0362,
+   -0.0606,
+   0.0273,
+   0.0743
+  ]
+ },
+ {
+  "name": "Abductor digiti minimi of right hand",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37396",
+  "first": 1438542,
+  "count": 672,
+  "bounds": [
+   -0.241,
+   0.8072,
+   0.0492,
+   -0.2197,
+   0.8727,
+   0.0707
+  ]
+ },
+ {
+  "name": "Acromial part of left deltoid",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA34683",
+  "first": 1439214,
+  "count": 1752,
+  "bounds": [
+   0.1452,
+   1.2829,
+   -0.0396,
+   0.2281,
+   1.426,
+   0.0244
+  ]
+ },
+ {
+  "name": "Acromial part of right deltoid",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA34682",
+  "first": 1440966,
+  "count": 1752,
+  "bounds": [
+   -0.2281,
+   1.2829,
+   -0.0396,
+   -0.1452,
+   1.426,
+   0.0244
+  ]
+ },
+ {
+  "name": "Ascending part of left trapezius",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA33583",
+  "first": 1442718,
+  "count": 14166,
+  "bounds": [
+   0.0,
+   1.1311,
+   -0.1051,
+   0.1496,
+   1.4201,
+   -0.0314
+  ]
+ },
+ {
+  "name": "Ascending part of right trapezius",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA33581",
+  "first": 1456884,
+  "count": 14166,
+  "bounds": [
+   -0.1496,
+   1.1311,
+   -0.1051,
+   0.0,
+   1.4201,
+   -0.0314
+  ]
+ },
+ {
+  "name": "Clavicular part of left deltoid",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA34681",
+  "first": 1471050,
+  "count": 2952,
+  "bounds": [
+   0.0876,
+   1.2816,
+   -0.0053,
+   0.2048,
+   1.4345,
+   0.0432
+  ]
+ },
+ {
+  "name": "Clavicular part of left pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA34691",
+  "first": 1474002,
+  "count": 2490,
+  "bounds": [
+   0.0258,
+   1.3119,
+   0.0015,
+   0.1953,
+   1.414,
+   0.0659
+  ]
+ },
+ {
+  "name": "Clavicular part of right deltoid",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA34680",
+  "first": 1476492,
+  "count": 2952,
+  "bounds": [
+   -0.2048,
+   1.2816,
+   -0.0053,
+   -0.0876,
+   1.4345,
+   0.0432
+  ]
+ },
+ {
+  "name": "Clavicular part of right pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA34690",
+  "first": 1479444,
+  "count": 2490,
+  "bounds": [
+   -0.1953,
+   1.3119,
+   0.0015,
+   -0.0258,
+   1.414,
+   0.0659
+  ]
+ },
+ {
+  "name": "Descending part of left trapezius",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA33587",
+  "first": 1481934,
+  "count": 9570,
+  "bounds": [
+   -0.0002,
+   1.417,
+   -0.0728,
+   0.1311,
+   1.5852,
+   0.0219
+  ]
+ },
+ {
+  "name": "Descending part of right trapezius",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA33586",
+  "first": 1491504,
+  "count": 9570,
+  "bounds": [
+   -0.1311,
+   1.417,
+   -0.0728,
+   0.0002,
+   1.5852,
+   0.0219
+  ]
+ },
+ {
+  "name": "Flexor digiti minimi brevis of left hand",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37399",
+  "first": 1501074,
+  "count": 480,
+  "bounds": [
+   0.225,
+   0.8096,
+   0.0502,
+   0.2452,
+   0.8707,
+   0.0699
+  ]
+ },
+ {
+  "name": "Flexor digiti minimi brevis of right hand",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37398",
+  "first": 1501554,
+  "count": 480,
+  "bounds": [
+   -0.2452,
+   0.8096,
+   0.0502,
+   -0.225,
+   0.8707,
+   0.0699
+  ]
+ },
+ {
+  "name": "Flexor retinaculum of left wrist",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA40121",
+  "first": 1502034,
+  "count": 2586,
+  "bounds": [
+   0.2347,
+   0.8575,
+   0.0471,
+   0.2709,
+   0.884,
+   0.0613
+  ]
+ },
+ {
+  "name": "Flexor retinaculum of right wrist",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA40120",
+  "first": 1504620,
+  "count": 2586,
+  "bounds": [
+   -0.2709,
+   0.8575,
+   0.0471,
+   -0.2347,
+   0.884,
+   0.0613
+  ]
+ },
+ {
+  "name": "Humeral head of left flexor carpi ulnaris",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38618",
+  "first": 1507206,
+  "count": 3576,
+  "bounds": [
+   0.1797,
+   0.8587,
+   -0.0194,
+   0.2476,
+   1.128,
+   0.0582
+  ]
+ },
+ {
+  "name": "Humeral head of left pronator teres",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38561",
+  "first": 1510782,
+  "count": 2448,
+  "bounds": [
+   0.1868,
+   0.9954,
+   -0.013,
+   0.2585,
+   1.1443,
+   0.023
+  ]
+ },
+ {
+  "name": "Humeral head of right flexor carpi ulnaris",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38617",
+  "first": 1513230,
+  "count": 3576,
+  "bounds": [
+   -0.2476,
+   0.8587,
+   -0.0194,
+   -0.1797,
+   1.128,
+   0.0582
+  ]
+ },
+ {
+  "name": "Humeral head of right pronator teres",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38560",
+  "first": 1516806,
+  "count": 2448,
+  "bounds": [
+   -0.2585,
+   0.9954,
+   -0.013,
+   -0.1868,
+   1.1443,
+   0.023
+  ]
+ },
+ {
+  "name": "Lateral head of left gastrocnemius",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45961",
+  "first": 1519254,
+  "count": 4116,
+  "bounds": [
+   0.0604,
+   0.2108,
+   -0.0746,
+   0.1181,
+   0.5026,
+   0.0023
+  ]
+ },
+ {
+  "name": "Lateral head of left triceps brachii",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37698",
+  "first": 1523370,
+  "count": 3516,
+  "bounds": [
+   0.1733,
+   1.1132,
+   -0.0603,
+   0.2292,
+   1.3709,
+   -0.0095
+  ]
+ },
+ {
+  "name": "Lateral head of right gastrocnemius",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45960",
+  "first": 1526886,
+  "count": 4116,
+  "bounds": [
+   -0.1181,
+   0.2108,
+   -0.0746,
+   -0.0604,
+   0.5026,
+   0.0023
+  ]
+ },
+ {
+  "name": "Lateral head of right triceps brachii",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37697",
+  "first": 1531002,
+  "count": 3516,
+  "bounds": [
+   -0.2292,
+   1.1132,
+   -0.0603,
+   -0.1733,
+   1.3709,
+   -0.0095
+  ]
+ },
+ {
+  "name": "Left abductor hallucis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37460",
+  "first": 1534518,
+  "count": 1434,
+  "bounds": [
+   0.0529,
+   0.0117,
+   -0.0232,
+   0.0902,
+   0.0396,
+   0.1148
+  ]
+ },
+ {
+  "name": "Left abductor pollicis brevis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37387",
+  "first": 1535952,
+  "count": 1002,
+  "bounds": [
+   0.262,
+   0.8469,
+   0.041,
+   0.3035,
+   0.8863,
+   0.0743
+  ]
+ },
+ {
+  "name": "Left abductor pollicis longus",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38517",
+  "first": 1536954,
+  "count": 2514,
+  "bounds": [
+   0.2264,
+   0.8659,
+   -0.0104,
+   0.2905,
+   1.0494,
+   0.0533
+  ]
+ },
+ {
+  "name": "Left adductor longus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22457",
+  "first": 1539468,
+  "count": 3528,
+  "bounds": [
+   0.015,
+   0.5874,
+   0.0082,
+   0.0953,
+   0.882,
+   0.0545
+  ]
+ },
+ {
+  "name": "Left adductor magnus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22460",
+  "first": 1542996,
+  "count": 8058,
+  "bounds": [
+   0.0138,
+   0.4571,
+   -0.026,
+   0.1134,
+   0.8587,
+   0.0348
+  ]
+ },
+ {
+  "name": "Left anconeus",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37706",
+  "first": 1551054,
+  "count": 1722,
+  "bounds": [
+   0.2057,
+   1.0373,
+   -0.0384,
+   0.23,
+   1.1399,
+   -0.0115
+  ]
+ },
+ {
+  "name": "Left brachialis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37669",
+  "first": 1552776,
+  "count": 2352,
+  "bounds": [
+   0.1761,
+   1.0729,
+   -0.0204,
+   0.2327,
+   1.2989,
+   0.008
+  ]
+ },
+ {
+  "name": "Left brachioradialis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38487",
+  "first": 1555128,
+  "count": 6576,
+  "bounds": [
+   0.2075,
+   0.8867,
+   -0.0246,
+   0.2818,
+   1.2261,
+   0.0446
+  ]
+ },
+ {
+  "name": "Left calcaneal tendon",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA264844",
+  "first": 1561704,
+  "count": 5196,
+  "bounds": [
+   0.0408,
+   0.022,
+   -0.0546,
+   0.0977,
+   0.2359,
+   -0.024
+  ]
+ },
+ {
+  "name": "Left coracobrachialis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37666",
+  "first": 1566900,
+  "count": 588,
+  "bounds": [
+   0.129,
+   1.2486,
+   -0.0149,
+   0.1885,
+   1.4067,
+   0.028
+  ]
+ },
+ {
+  "name": "Left depressor anguli oris",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1567488,
+  "count": 3564,
+  "bounds": [
+   0.0118,
+   1.5011,
+   0.0675,
+   0.036,
+   1.5426,
+   0.0913
+  ]
+ },
+ {
+  "name": "Left depressor labii inferioris",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1571052,
+  "count": 4992,
+  "bounds": [
+   0.0006,
+   1.5035,
+   0.0754,
+   0.0311,
+   1.5329,
+   0.1023
+  ]
+ },
+ {
+  "name": "Left extensor carpi radialis brevis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38499",
+  "first": 1576044,
+  "count": 2826,
+  "bounds": [
+   0.2246,
+   0.8537,
+   -0.0281,
+   0.2714,
+   1.1562,
+   0.0374
+  ]
+ },
+ {
+  "name": "Left extensor carpi radialis longus",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38496",
+  "first": 1578870,
+  "count": 3336,
+  "bounds": [
+   0.2193,
+   0.8564,
+   -0.0272,
+   0.278,
+   1.1806,
+   0.0439
+  ]
+ },
+ {
+  "name": "Left extensor carpi ulnaris",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38508",
+  "first": 1582206,
+  "count": 2622,
+  "bounds": [
+   0.2201,
+   0.8489,
+   -0.0307,
+   0.2414,
+   1.1374,
+   0.0504
+  ]
+ },
+ {
+  "name": "Left extensor carpi ulnaris (2)",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38508",
+  "first": 1584828,
+  "count": 1614,
+  "bounds": [
+   0.2209,
+   0.8547,
+   -0.0127,
+   0.241,
+   1.0389,
+   0.0479
+  ]
+ },
+ {
+  "name": "Left extensor digiti minimi",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38505",
+  "first": 1586442,
+  "count": 1932,
+  "bounds": [
+   0.2258,
+   0.8017,
+   -0.0265,
+   0.2449,
+   1.1289,
+   0.0651
+  ]
+ },
+ {
+  "name": "Left extensor digitorum",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38502",
+  "first": 1588374,
+  "count": 5796,
+  "bounds": [
+   0.2214,
+   0.7551,
+   -0.0352,
+   0.3061,
+   1.1391,
+   0.0838
+  ]
+ },
+ {
+  "name": "Left extensor digitorum longus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22549",
+  "first": 1594170,
+  "count": 6072,
+  "bounds": [
+   0.0882,
+   0.01,
+   -0.0215,
+   0.1672,
+   0.4376,
+   0.1451
+  ]
+ },
+ {
+  "name": "Left extensor hallucis brevis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA51145",
+  "first": 1600242,
+  "count": 1644,
+  "bounds": [
+   0.0891,
+   0.0233,
+   -0.0022,
+   0.1055,
+   0.0718,
+   0.1193
+  ]
+ },
+ {
+  "name": "Left extensor hallucis longus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22547",
+  "first": 1601886,
+  "count": 2226,
+  "bounds": [
+   0.077,
+   0.0203,
+   -0.015,
+   0.1088,
+   0.2947,
+   0.131
+  ]
+ },
+ {
+  "name": "Left extensor pollicis brevis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38520",
+  "first": 1604112,
+  "count": 1338,
+  "bounds": [
+   0.2341,
+   0.8354,
+   0.0106,
+   0.3112,
+   0.9732,
+   0.0696
+  ]
+ },
+ {
+  "name": "Left extensor pollicis longus",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38523",
+  "first": 1605450,
+  "count": 1788,
+  "bounds": [
+   0.2235,
+   0.8103,
+   -0.0047,
+   0.3206,
+   1.0138,
+   0.0847
+  ]
+ },
+ {
+  "name": "Left external oblique",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13337",
+  "first": 1607238,
+  "count": 142854,
+  "bounds": [
+   0.0014,
+   0.8695,
+   -0.044,
+   0.1429,
+   1.2915,
+   0.1416
+  ]
+ },
+ {
+  "name": "Left fibularis brevis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22555",
+  "first": 1750092,
+  "count": 2364,
+  "bounds": [
+   0.0809,
+   0.0205,
+   -0.0368,
+   0.1171,
+   0.2668,
+   0.0176
+  ]
+ },
+ {
+  "name": "Left fibularis longus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22553",
+  "first": 1752456,
+  "count": 5202,
+  "bounds": [
+   0.0812,
+   0.0241,
+   -0.0397,
+   0.1276,
+   0.431,
+   0.0582
+  ]
+ },
+ {
+  "name": "Left fibularis tertius",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22551",
+  "first": 1757658,
+  "count": 1884,
+  "bounds": [
+   0.0888,
+   0.0233,
+   -0.0175,
+   0.1211,
+   0.158,
+   0.0243
+  ]
+ },
+ {
+  "name": "Left flexor carpi radialis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38461",
+  "first": 1759542,
+  "count": 1542,
+  "bounds": [
+   0.1835,
+   0.8582,
+   -0.0094,
+   0.2726,
+   1.135,
+   0.057
+  ]
+ },
+ {
+  "name": "Left flexor digitorum brevis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37462",
+  "first": 1761084,
+  "count": 3264,
+  "bounds": [
+   0.0575,
+   0.0041,
+   -0.0348,
+   0.1645,
+   0.0254,
+   0.1397
+  ]
+ },
+ {
+  "name": "Left flexor digitorum superficialis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38471",
+  "first": 1764348,
+  "count": 11730,
+  "bounds": [
+   0.1793,
+   0.7544,
+   -0.0131,
+   0.3057,
+   1.1314,
+   0.0899
+  ]
+ },
+ {
+  "name": "Left flexor digitorum superficialis (2)",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38471",
+  "first": 1776078,
+  "count": 1164,
+  "bounds": [
+   0.2247,
+   0.891,
+   0.001,
+   0.2551,
+   1.0712,
+   0.0551
+  ]
+ },
+ {
+  "name": "Left flexor pollicis brevis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37389",
+  "first": 1777242,
+  "count": 960,
+  "bounds": [
+   -0.302,
+   0.8436,
+   0.0455,
+   -0.2555,
+   0.8731,
+   0.0734
+  ]
+ },
+ {
+  "name": "Left frontalis",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1778202,
+  "count": 24000,
+  "bounds": [
+   0.0,
+   1.6074,
+   0.0591,
+   0.0584,
+   1.6775,
+   0.1062
+  ]
+ },
+ {
+  "name": "Left gluteus maximus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22329",
+  "first": 1802202,
+  "count": 3282,
+  "bounds": [
+   0.0,
+   0.7451,
+   -0.1003,
+   0.1436,
+   1.0117,
+   0.0
+  ]
+ },
+ {
+  "name": "Left gluteus medius",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22331",
+  "first": 1805484,
+  "count": 4530,
+  "bounds": [
+   0.0585,
+   0.8674,
+   -0.0635,
+   0.1509,
+   1.0291,
+   0.0238
+  ]
+ },
+ {
+  "name": "Left gracilis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA43884",
+  "first": 1810014,
+  "count": 4266,
+  "bounds": [
+   0.0109,
+   0.3613,
+   -0.0151,
+   0.0716,
+   0.8764,
+   0.0544
+  ]
+ },
+ {
+  "name": "Left iliotibial tract",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA58777",
+  "first": 1814280,
+  "count": 23172,
+  "bounds": [
+   0.0899,
+   0.3926,
+   -0.0467,
+   0.1625,
+   1.0232,
+   0.0341
+  ]
+ },
+ {
+  "name": "Left infraspinatus muscle",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32548",
+  "first": 1837452,
+  "count": 1164,
+  "bounds": [
+   0.0592,
+   1.284,
+   -0.084,
+   0.1901,
+   1.4098,
+   -0.0014
+  ]
+ },
+ {
+  "name": "Left latissimus dorsi",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1838616,
+  "count": 48000,
+  "bounds": [
+   -0.0015,
+   0.9402,
+   -0.1015,
+   0.184,
+   1.3445,
+   -0.0029
+  ]
+ },
+ {
+  "name": "Left levator labii superioris",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1886616,
+  "count": 3240,
+  "bounds": [
+   0.0118,
+   1.5505,
+   0.0858,
+   0.0388,
+   1.5793,
+   0.1006
+  ]
+ },
+ {
+  "name": "Left levator scapulae",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32541",
+  "first": 1889856,
+  "count": 4452,
+  "bounds": [
+   0.0201,
+   1.3862,
+   -0.0683,
+   0.0821,
+   1.5478,
+   0.0043
+  ]
+ },
+ {
+  "name": "Left mentalis",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1894308,
+  "count": 996,
+  "bounds": [
+   0.001,
+   1.5013,
+   0.0922,
+   0.0145,
+   1.5158,
+   0.0991
+  ]
+ },
+ {
+  "name": "Left nasalis",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1895304,
+  "count": 4224,
+  "bounds": [
+   0.0015,
+   1.5663,
+   0.095,
+   0.0149,
+   1.6061,
+   0.1168
+  ]
+ },
+ {
+  "name": "Left omohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13349",
+  "first": 1899528,
+  "count": 7230,
+  "bounds": [
+   0.0102,
+   1.3948,
+   -0.054,
+   0.1055,
+   1.5064,
+   0.0441
+  ]
+ },
+ {
+  "name": "Left orbicularis oris",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1906758,
+  "count": 11280,
+  "bounds": [
+   -0.0002,
+   1.5117,
+   0.0843,
+   0.0321,
+   1.5573,
+   0.1118
+  ]
+ },
+ {
+  "name": "Left orbital part of orbicularis oculi",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1918038,
+  "count": 14340,
+  "bounds": [
+   0.009,
+   1.5705,
+   0.0721,
+   0.0533,
+   1.6202,
+   0.1036
+  ]
+ },
+ {
+  "name": "Left palmaris longus",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38464",
+  "first": 1932378,
+  "count": 6654,
+  "bounds": [
+   0.1783,
+   0.8106,
+   -0.0088,
+   0.2917,
+   1.133,
+   0.0716
+  ]
+ },
+ {
+  "name": "Left palpebral part of orbicularis oculi",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1939032,
+  "count": 4980,
+  "bounds": [
+   0.0129,
+   1.5823,
+   0.0804,
+   0.0464,
+   1.6065,
+   0.0976
+  ]
+ },
+ {
+  "name": "Left pectineus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22451",
+  "first": 1944012,
+  "count": 1860,
+  "bounds": [
+   0.0222,
+   0.7524,
+   -0.0016,
+   0.0998,
+   0.8951,
+   0.0578
+  ]
+ },
+ {
+  "name": "Left posterior layer of thoracolumbar fascia",
+  "group": "surface",
+  "region": "bones",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1945872,
+  "count": 3756,
+  "bounds": [
+   0.0,
+   0.9305,
+   -0.0734,
+   0.0771,
+   1.1662,
+   -0.0346
+  ]
+ },
+ {
+  "name": "Left procerus",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1949628,
+  "count": 3276,
+  "bounds": [
+   -0.0003,
+   1.5969,
+   0.1001,
+   0.0231,
+   1.6331,
+   0.1062
+  ]
+ },
+ {
+  "name": "Left rectus abdominis",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 1952904,
+  "count": 48000,
+  "bounds": [
+   -0.0022,
+   0.8613,
+   0.0484,
+   0.0805,
+   1.2603,
+   0.1352
+  ]
+ },
+ {
+  "name": "Left rectus femoris",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38929",
+  "first": 2000904,
+  "count": 7674,
+  "bounds": [
+   0.0618,
+   0.3922,
+   0.0038,
+   0.155,
+   0.9501,
+   0.0741
+  ]
+ },
+ {
+  "name": "Left risorius",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2008578,
+  "count": 3552,
+  "bounds": [
+   0.0287,
+   1.5183,
+   0.0606,
+   0.0484,
+   1.5454,
+   0.0881
+  ]
+ },
+ {
+  "name": "Left sartorius",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22355",
+  "first": 2012130,
+  "count": 4644,
+  "bounds": [
+   0.0195,
+   0.3522,
+   0.0035,
+   0.1321,
+   0.98,
+   0.0628
+  ]
+ },
+ {
+  "name": "Left semimembranosus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22449",
+  "first": 2016774,
+  "count": 6222,
+  "bounds": [
+   0.0122,
+   0.393,
+   -0.0426,
+   0.0722,
+   0.8338,
+   0.0253
+  ]
+ },
+ {
+  "name": "Left semitendinosus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22359",
+  "first": 2022996,
+  "count": 3660,
+  "bounds": [
+   0.0257,
+   0.3604,
+   -0.0557,
+   0.0693,
+   0.8427,
+   0.0203
+  ]
+ },
+ {
+  "name": "Left serratus anterior",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13399",
+  "first": 2026656,
+  "count": 65988,
+  "bounds": [
+   0.0559,
+   1.1548,
+   -0.0862,
+   0.1463,
+   1.4283,
+   0.0804
+  ]
+ },
+ {
+  "name": "Left soleus",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22559",
+  "first": 2092644,
+  "count": 5946,
+  "bounds": [
+   0.0345,
+   0.1098,
+   -0.0483,
+   0.1164,
+   0.4374,
+   0.013
+  ]
+ },
+ {
+  "name": "Left splenius capitis",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22729",
+  "first": 2098590,
+  "count": 10536,
+  "bounds": [
+   0.0,
+   1.3623,
+   -0.0825,
+   0.0606,
+   1.5783,
+   -0.0061
+  ]
+ },
+ {
+  "name": "Left sternocleidomastoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13409",
+  "first": 2109126,
+  "count": 13800,
+  "bounds": [
+   0.0,
+   1.379,
+   -0.0429,
+   0.0627,
+   1.582,
+   0.0783
+  ]
+ },
+ {
+  "name": "Left sternohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13347",
+  "first": 2122926,
+  "count": 4152,
+  "bounds": [
+   0.0013,
+   1.3904,
+   0.0274,
+   0.0262,
+   1.508,
+   0.0593
+  ]
+ },
+ {
+  "name": "Left sternothyroid",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13351",
+  "first": 2127078,
+  "count": 3492,
+  "bounds": [
+   0.0014,
+   1.3787,
+   0.0162,
+   0.0229,
+   1.494,
+   0.063
+  ]
+ },
+ {
+  "name": "Left superficial part of masseter",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2130570,
+  "count": 8424,
+  "bounds": [
+   0.0362,
+   1.5153,
+   0.0337,
+   0.0627,
+   1.5774,
+   0.0733
+  ]
+ },
+ {
+  "name": "Left temporalis",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2138994,
+  "count": 23994,
+  "bounds": [
+   0.0379,
+   1.5493,
+   -0.034,
+   0.0767,
+   1.6653,
+   0.0801
+  ]
+ },
+ {
+  "name": "Left tensor fasciae latae",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22426",
+  "first": 2162988,
+  "count": 1692,
+  "bounds": [
+   0.127,
+   0.8368,
+   0.0136,
+   0.1612,
+   0.997,
+   0.0551
+  ]
+ },
+ {
+  "name": "Left teres major",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32552",
+  "first": 2164680,
+  "count": 1404,
+  "bounds": [
+   0.0859,
+   1.2672,
+   -0.0821,
+   0.1728,
+   1.3646,
+   0.0013
+  ]
+ },
+ {
+  "name": "Left teres minor",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA32554",
+  "first": 2166084,
+  "count": 678,
+  "bounds": [
+   0.1043,
+   1.2982,
+   -0.0679,
+   0.1917,
+   1.3959,
+   0.0015
+  ]
+ },
+ {
+  "name": "Left thyrohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA13353",
+  "first": 2166762,
+  "count": 1938,
+  "bounds": [
+   0.0053,
+   1.4753,
+   0.0163,
+   0.0199,
+   1.5081,
+   0.0449
+  ]
+ },
+ {
+  "name": "Left tibialis anterior",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA22545",
+  "first": 2168700,
+  "count": 3354,
+  "bounds": [
+   0.0658,
+   0.0397,
+   -0.0077,
+   0.1179,
+   0.4342,
+   0.0663
+  ]
+ },
+ {
+  "name": "Left vastus lateralis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38931",
+  "first": 2172054,
+  "count": 9024,
+  "bounds": [
+   0.0827,
+   0.3952,
+   -0.023,
+   0.1597,
+   0.8667,
+   0.0589
+  ]
+ },
+ {
+  "name": "Left vastus medialis",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38933",
+  "first": 2181078,
+  "count": 6144,
+  "bounds": [
+   0.0338,
+   0.4182,
+   0.009,
+   0.1067,
+   0.8165,
+   0.0688
+  ]
+ },
+ {
+  "name": "Left zygomaticus major",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2187222,
+  "count": 4782,
+  "bounds": [
+   0.026,
+   1.5274,
+   0.067,
+   0.0555,
+   1.5819,
+   0.0926
+  ]
+ },
+ {
+  "name": "Left zygomaticus minor",
+  "group": "surface",
+  "region": "head",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2192004,
+  "count": 2592,
+  "bounds": [
+   0.0127,
+   1.5499,
+   0.077,
+   0.0503,
+   1.5804,
+   0.1013
+  ]
+ },
+ {
+  "name": "Linea alba",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "midline",
+  "kind": "muscle",
+  "fma": "FMA11336",
+  "first": 2194596,
+  "count": 2682,
+  "bounds": [
+   -0.0092,
+   0.8662,
+   0.033,
+   0.0082,
+   1.2559,
+   0.1327
+  ]
+ },
+ {
+  "name": "Long head of left biceps brachii",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37687",
+  "first": 2197278,
+  "count": 1908,
+  "bounds": [
+   0.1345,
+   1.0721,
+   -0.0125,
+   0.2311,
+   1.4187,
+   0.0291
+  ]
+ },
+ {
+  "name": "Long head of left biceps femoris",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45889",
+  "first": 2199186,
+  "count": 6894,
+  "bounds": [
+   0.0478,
+   0.4054,
+   -0.062,
+   0.1278,
+   0.8436,
+   -0.0066
+  ]
+ },
+ {
+  "name": "Long head of left triceps brachii",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37700",
+  "first": 2206080,
+  "count": 2142,
+  "bounds": [
+   0.1334,
+   1.113,
+   -0.0618,
+   0.2177,
+   1.3761,
+   -0.0147
+  ]
+ },
+ {
+  "name": "Long head of right biceps brachii",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37686",
+  "first": 2208222,
+  "count": 1908,
+  "bounds": [
+   -0.2311,
+   1.0721,
+   -0.0125,
+   -0.1345,
+   1.4187,
+   0.0291
+  ]
+ },
+ {
+  "name": "Long head of right biceps femoris",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45888",
+  "first": 2210130,
+  "count": 6894,
+  "bounds": [
+   -0.1278,
+   0.4054,
+   -0.062,
+   -0.0478,
+   0.8436,
+   -0.0066
+  ]
+ },
+ {
+  "name": "Long head of right triceps brachii",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37699",
+  "first": 2217024,
+  "count": 2142,
+  "bounds": [
+   -0.2177,
+   1.113,
+   -0.0618,
+   -0.1334,
+   1.3761,
+   -0.0147
+  ]
+ },
+ {
+  "name": "Medial head of left gastrocnemius",
+  "group": "surface",
+  "region": "left leg",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA45958",
+  "first": 2219166,
+  "count": 5178,
+  "bounds": [
+   0.0206,
+   0.2003,
+   -0.0668,
+   0.0754,
+   0.5113,
+   0.0136
+  ]
+ },
+ {
+  "name": "Medial head of left triceps brachii",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37696",
+  "first": 2224344,
+  "count": 1122,
+  "bounds": [
+   0.1662,
+   1.107,
+   -0.0341,
+   0.2275,
+   1.3343,
+   -0.0064
+  ]
+ },
+ {
+  "name": "Medial head of right gastrocnemius",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA45957",
+  "first": 2225466,
+  "count": 5178,
+  "bounds": [
+   -0.0754,
+   0.2003,
+   -0.0668,
+   -0.0206,
+   0.5113,
+   0.0136
+  ]
+ },
+ {
+  "name": "Medial head of right triceps brachii",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37695",
+  "first": 2230644,
+  "count": 1122,
+  "bounds": [
+   -0.2275,
+   1.107,
+   -0.0341,
+   -0.1662,
+   1.3343,
+   -0.0064
+  ]
+ },
+ {
+  "name": "Right abductor hallucis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37459",
+  "first": 2231766,
+  "count": 1434,
+  "bounds": [
+   -0.0902,
+   0.0117,
+   -0.0232,
+   -0.0529,
+   0.0396,
+   0.1148
+  ]
+ },
+ {
+  "name": "Right abductor pollicis brevis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37386",
+  "first": 2233200,
+  "count": 1002,
+  "bounds": [
+   -0.3035,
+   0.8469,
+   0.041,
+   -0.262,
+   0.8863,
+   0.0743
+  ]
+ },
+ {
+  "name": "Right abductor pollicis longus",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38516",
+  "first": 2234202,
+  "count": 2514,
+  "bounds": [
+   -0.2905,
+   0.8659,
+   -0.0104,
+   -0.2264,
+   1.0494,
+   0.0533
+  ]
+ },
+ {
+  "name": "Right adductor longus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22456",
+  "first": 2236716,
+  "count": 3528,
+  "bounds": [
+   -0.0953,
+   0.5874,
+   0.0082,
+   -0.015,
+   0.882,
+   0.0545
+  ]
+ },
+ {
+  "name": "Right adductor magnus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22459",
+  "first": 2240244,
+  "count": 8058,
+  "bounds": [
+   -0.1134,
+   0.4571,
+   -0.026,
+   -0.0138,
+   0.8587,
+   0.0348
+  ]
+ },
+ {
+  "name": "Right anconeus",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37705",
+  "first": 2248302,
+  "count": 1722,
+  "bounds": [
+   -0.23,
+   1.0373,
+   -0.0384,
+   -0.2057,
+   1.1399,
+   -0.0115
+  ]
+ },
+ {
+  "name": "Right brachialis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37668",
+  "first": 2250024,
+  "count": 2352,
+  "bounds": [
+   -0.2327,
+   1.0729,
+   -0.0204,
+   -0.1761,
+   1.2989,
+   0.008
+  ]
+ },
+ {
+  "name": "Right brachioradialis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38486",
+  "first": 2252376,
+  "count": 6576,
+  "bounds": [
+   -0.2818,
+   0.8867,
+   -0.0246,
+   -0.2075,
+   1.2261,
+   0.0446
+  ]
+ },
+ {
+  "name": "Right calcaneal tendon",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA258847",
+  "first": 2258952,
+  "count": 5196,
+  "bounds": [
+   -0.0977,
+   0.022,
+   -0.0546,
+   -0.0408,
+   0.2359,
+   -0.024
+  ]
+ },
+ {
+  "name": "Right coracobrachialis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37665",
+  "first": 2264148,
+  "count": 588,
+  "bounds": [
+   -0.1885,
+   1.2486,
+   -0.0149,
+   -0.129,
+   1.4067,
+   0.028
+  ]
+ },
+ {
+  "name": "Right depressor anguli oris",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2264736,
+  "count": 3564,
+  "bounds": [
+   -0.036,
+   1.5011,
+   0.0675,
+   -0.0118,
+   1.5426,
+   0.0913
+  ]
+ },
+ {
+  "name": "Right depressor labii inferioris",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2268300,
+  "count": 4992,
+  "bounds": [
+   -0.0311,
+   1.5035,
+   0.0754,
+   -0.0006,
+   1.5329,
+   0.1023
+  ]
+ },
+ {
+  "name": "Right extensor carpi radialis brevis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38498",
+  "first": 2273292,
+  "count": 2826,
+  "bounds": [
+   -0.2714,
+   0.8537,
+   -0.0281,
+   -0.2246,
+   1.1562,
+   0.0374
+  ]
+ },
+ {
+  "name": "Right extensor carpi radialis longus",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38495",
+  "first": 2276118,
+  "count": 3336,
+  "bounds": [
+   -0.278,
+   0.8564,
+   -0.0272,
+   -0.2193,
+   1.1806,
+   0.0439
+  ]
+ },
+ {
+  "name": "Right extensor carpi ulnaris",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38507",
+  "first": 2279454,
+  "count": 2622,
+  "bounds": [
+   -0.2414,
+   0.8489,
+   -0.0307,
+   -0.2201,
+   1.1374,
+   0.0504
+  ]
+ },
+ {
+  "name": "Right extensor carpi ulnaris (2)",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38507",
+  "first": 2282076,
+  "count": 1614,
+  "bounds": [
+   -0.241,
+   0.8547,
+   -0.0127,
+   -0.2209,
+   1.0389,
+   0.0479
+  ]
+ },
+ {
+  "name": "Right extensor digiti minimi",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38504",
+  "first": 2283690,
+  "count": 1932,
+  "bounds": [
+   -0.2449,
+   0.8017,
+   -0.0265,
+   -0.2258,
+   1.1289,
+   0.0651
+  ]
+ },
+ {
+  "name": "Right extensor digitorum",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38501",
+  "first": 2285622,
+  "count": 5796,
+  "bounds": [
+   -0.3061,
+   0.7551,
+   -0.0352,
+   -0.2214,
+   1.1391,
+   0.0838
+  ]
+ },
+ {
+  "name": "Right extensor digitorum longus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22548",
+  "first": 2291418,
+  "count": 6072,
+  "bounds": [
+   -0.1672,
+   0.01,
+   -0.0215,
+   -0.0882,
+   0.4376,
+   0.1451
+  ]
+ },
+ {
+  "name": "Right extensor hallucis brevis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA51144",
+  "first": 2297490,
+  "count": 1644,
+  "bounds": [
+   -0.1055,
+   0.0233,
+   -0.0022,
+   -0.0891,
+   0.0718,
+   0.1193
+  ]
+ },
+ {
+  "name": "Right extensor hallucis longus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22546",
+  "first": 2299134,
+  "count": 2226,
+  "bounds": [
+   -0.1088,
+   0.0203,
+   -0.015,
+   -0.077,
+   0.2947,
+   0.131
+  ]
+ },
+ {
+  "name": "Right extensor pollicis brevis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38519",
+  "first": 2301360,
+  "count": 1338,
+  "bounds": [
+   -0.3112,
+   0.8354,
+   0.0106,
+   -0.2341,
+   0.9732,
+   0.0696
+  ]
+ },
+ {
+  "name": "Right extensor pollicis longus",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38522",
+  "first": 2302698,
+  "count": 1788,
+  "bounds": [
+   -0.3206,
+   0.8103,
+   -0.0047,
+   -0.2235,
+   1.0138,
+   0.0847
+  ]
+ },
+ {
+  "name": "Right external oblique",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13336",
+  "first": 2304486,
+  "count": 142854,
+  "bounds": [
+   -0.1429,
+   0.8695,
+   -0.044,
+   -0.0014,
+   1.2915,
+   0.1416
+  ]
+ },
+ {
+  "name": "Right fibularis brevis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22554",
+  "first": 2447340,
+  "count": 2364,
+  "bounds": [
+   -0.1171,
+   0.0205,
+   -0.0368,
+   -0.0809,
+   0.2668,
+   0.0176
+  ]
+ },
+ {
+  "name": "Right fibularis longus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22552",
+  "first": 2449704,
+  "count": 5202,
+  "bounds": [
+   -0.1276,
+   0.0241,
+   -0.0397,
+   -0.0812,
+   0.431,
+   0.0582
+  ]
+ },
+ {
+  "name": "Right fibularis tertius",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22550",
+  "first": 2454906,
+  "count": 1884,
+  "bounds": [
+   -0.1211,
+   0.0233,
+   -0.0175,
+   -0.0888,
+   0.158,
+   0.0243
+  ]
+ },
+ {
+  "name": "Right flexor carpi radialis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38460",
+  "first": 2456790,
+  "count": 1542,
+  "bounds": [
+   -0.2726,
+   0.8582,
+   -0.0094,
+   -0.1835,
+   1.135,
+   0.057
+  ]
+ },
+ {
+  "name": "Right flexor digitorum brevis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37461",
+  "first": 2458332,
+  "count": 3264,
+  "bounds": [
+   -0.1645,
+   0.0041,
+   -0.0348,
+   -0.0575,
+   0.0254,
+   0.1397
+  ]
+ },
+ {
+  "name": "Right flexor digitorum superficialis",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38470",
+  "first": 2461596,
+  "count": 11730,
+  "bounds": [
+   -0.3057,
+   0.7544,
+   -0.0131,
+   -0.1793,
+   1.1314,
+   0.0899
+  ]
+ },
+ {
+  "name": "Right flexor digitorum superficialis (2)",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38470",
+  "first": 2473326,
+  "count": 1164,
+  "bounds": [
+   -0.2551,
+   0.891,
+   0.001,
+   -0.2247,
+   1.0712,
+   0.0551
+  ]
+ },
+ {
+  "name": "Right flexor pollicis brevis",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37388",
+  "first": 2474490,
+  "count": 960,
+  "bounds": [
+   0.2555,
+   0.8436,
+   0.0455,
+   0.302,
+   0.8731,
+   0.0734
+  ]
+ },
+ {
+  "name": "Right frontalis",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2475450,
+  "count": 24000,
+  "bounds": [
+   -0.0584,
+   1.6074,
+   0.0591,
+   0.0,
+   1.6775,
+   0.1062
+  ]
+ },
+ {
+  "name": "Right gluteus maximus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22328",
+  "first": 2499450,
+  "count": 3282,
+  "bounds": [
+   -0.1436,
+   0.7451,
+   -0.1003,
+   0.0,
+   1.0117,
+   0.0
+  ]
+ },
+ {
+  "name": "Right gluteus medius",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22330",
+  "first": 2502732,
+  "count": 4530,
+  "bounds": [
+   -0.1509,
+   0.8674,
+   -0.0635,
+   -0.0585,
+   1.0291,
+   0.0238
+  ]
+ },
+ {
+  "name": "Right gracilis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA43883",
+  "first": 2507262,
+  "count": 4266,
+  "bounds": [
+   -0.0716,
+   0.3613,
+   -0.0151,
+   -0.0109,
+   0.8764,
+   0.0544
+  ]
+ },
+ {
+  "name": "Right iliotibial tract",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA58776",
+  "first": 2511528,
+  "count": 23172,
+  "bounds": [
+   -0.1625,
+   0.3926,
+   -0.0467,
+   -0.0899,
+   1.0232,
+   0.0341
+  ]
+ },
+ {
+  "name": "Right infraspinatus muscle",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32547",
+  "first": 2534700,
+  "count": 1164,
+  "bounds": [
+   -0.1901,
+   1.284,
+   -0.084,
+   -0.0592,
+   1.4098,
+   -0.0014
+  ]
+ },
+ {
+  "name": "Right latissimus dorsi",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2535864,
+  "count": 48000,
+  "bounds": [
+   -0.184,
+   0.9402,
+   -0.1015,
+   0.0015,
+   1.3445,
+   -0.0029
+  ]
+ },
+ {
+  "name": "Right levator labii superioris",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2583864,
+  "count": 3240,
+  "bounds": [
+   -0.0388,
+   1.5505,
+   0.0858,
+   -0.0118,
+   1.5793,
+   0.1006
+  ]
+ },
+ {
+  "name": "Right levator scapulae",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32540",
+  "first": 2587104,
+  "count": 4452,
+  "bounds": [
+   -0.0821,
+   1.3862,
+   -0.0683,
+   -0.0201,
+   1.5478,
+   0.0043
+  ]
+ },
+ {
+  "name": "Right mentalis",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2591556,
+  "count": 996,
+  "bounds": [
+   -0.0145,
+   1.5013,
+   0.0922,
+   -0.001,
+   1.5158,
+   0.0991
+  ]
+ },
+ {
+  "name": "Right nasalis",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2592552,
+  "count": 4224,
+  "bounds": [
+   -0.0149,
+   1.5663,
+   0.095,
+   -0.0015,
+   1.6061,
+   0.1168
+  ]
+ },
+ {
+  "name": "Right omohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13348",
+  "first": 2596776,
+  "count": 7230,
+  "bounds": [
+   -0.1055,
+   1.3948,
+   -0.054,
+   -0.0102,
+   1.5064,
+   0.0441
+  ]
+ },
+ {
+  "name": "Right orbicularis oris",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2604006,
+  "count": 11280,
+  "bounds": [
+   -0.0321,
+   1.5117,
+   0.0843,
+   0.0002,
+   1.5573,
+   0.1118
+  ]
+ },
+ {
+  "name": "Right orbital part of orbicularis oculi",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2615286,
+  "count": 14340,
+  "bounds": [
+   -0.0533,
+   1.5705,
+   0.0721,
+   -0.009,
+   1.6202,
+   0.1036
+  ]
+ },
+ {
+  "name": "Right palmaris longus",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38463",
+  "first": 2629626,
+  "count": 6654,
+  "bounds": [
+   -0.2917,
+   0.8106,
+   -0.0088,
+   -0.1783,
+   1.133,
+   0.0716
+  ]
+ },
+ {
+  "name": "Right palpebral part of orbicularis oculi",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2636280,
+  "count": 4980,
+  "bounds": [
+   -0.0464,
+   1.5823,
+   0.0804,
+   -0.0129,
+   1.6065,
+   0.0976
+  ]
+ },
+ {
+  "name": "Right pectineus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22450",
+  "first": 2641260,
+  "count": 1860,
+  "bounds": [
+   -0.0998,
+   0.7524,
+   -0.0016,
+   -0.0222,
+   0.8951,
+   0.0578
+  ]
+ },
+ {
+  "name": "Right posterior layer of thoracolumbar fascia",
+  "group": "surface",
+  "region": "bones",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2643120,
+  "count": 3756,
+  "bounds": [
+   -0.0771,
+   0.9305,
+   -0.0734,
+   0.0,
+   1.1662,
+   -0.0346
+  ]
+ },
+ {
+  "name": "Right procerus",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2646876,
+  "count": 3276,
+  "bounds": [
+   -0.0231,
+   1.5969,
+   0.1001,
+   0.0003,
+   1.6331,
+   0.1062
+  ]
+ },
+ {
+  "name": "Right rectus abdominis",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2650152,
+  "count": 48000,
+  "bounds": [
+   -0.0805,
+   0.8613,
+   0.0484,
+   0.0022,
+   1.2603,
+   0.1352
+  ]
+ },
+ {
+  "name": "Right rectus femoris",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38928",
+  "first": 2698152,
+  "count": 7674,
+  "bounds": [
+   -0.155,
+   0.3922,
+   0.0038,
+   -0.0618,
+   0.9501,
+   0.0741
+  ]
+ },
+ {
+  "name": "Right risorius",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2705826,
+  "count": 3552,
+  "bounds": [
+   -0.0484,
+   1.5183,
+   0.0606,
+   -0.0287,
+   1.5454,
+   0.0881
+  ]
+ },
+ {
+  "name": "Right sartorius",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22354",
+  "first": 2709378,
+  "count": 4644,
+  "bounds": [
+   -0.1321,
+   0.3522,
+   0.0035,
+   -0.0195,
+   0.98,
+   0.0628
+  ]
+ },
+ {
+  "name": "Right semimembranosus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22448",
+  "first": 2714022,
+  "count": 6222,
+  "bounds": [
+   -0.0722,
+   0.393,
+   -0.0426,
+   -0.0122,
+   0.8338,
+   0.0253
+  ]
+ },
+ {
+  "name": "Right semitendinosus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22358",
+  "first": 2720244,
+  "count": 3660,
+  "bounds": [
+   -0.0693,
+   0.3604,
+   -0.0557,
+   -0.0257,
+   0.8427,
+   0.0203
+  ]
+ },
+ {
+  "name": "Right serratus anterior",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13398",
+  "first": 2723904,
+  "count": 65988,
+  "bounds": [
+   -0.1463,
+   1.1548,
+   -0.0862,
+   -0.0559,
+   1.4283,
+   0.0804
+  ]
+ },
+ {
+  "name": "Right soleus",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22558",
+  "first": 2789892,
+  "count": 5946,
+  "bounds": [
+   -0.1164,
+   0.1098,
+   -0.0483,
+   -0.0345,
+   0.4374,
+   0.013
+  ]
+ },
+ {
+  "name": "Right splenius capitis",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22728",
+  "first": 2795838,
+  "count": 10536,
+  "bounds": [
+   -0.0606,
+   1.3623,
+   -0.0825,
+   0.0,
+   1.5783,
+   -0.0061
+  ]
+ },
+ {
+  "name": "Right sternocleidomastoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13408",
+  "first": 2806374,
+  "count": 13800,
+  "bounds": [
+   -0.0627,
+   1.379,
+   -0.0429,
+   0.0,
+   1.582,
+   0.0783
+  ]
+ },
+ {
+  "name": "Right sternohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13346",
+  "first": 2820174,
+  "count": 4152,
+  "bounds": [
+   -0.0262,
+   1.3904,
+   0.0274,
+   -0.0013,
+   1.508,
+   0.0593
+  ]
+ },
+ {
+  "name": "Right sternothyroid",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13350",
+  "first": 2824326,
+  "count": 3492,
+  "bounds": [
+   -0.0229,
+   1.3787,
+   0.0162,
+   -0.0014,
+   1.494,
+   0.063
+  ]
+ },
+ {
+  "name": "Right superficial part of masseter",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2827818,
+  "count": 8424,
+  "bounds": [
+   -0.0627,
+   1.5153,
+   0.0337,
+   -0.0362,
+   1.5774,
+   0.0733
+  ]
+ },
+ {
+  "name": "Right temporalis",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2836242,
+  "count": 23994,
+  "bounds": [
+   -0.0767,
+   1.5493,
+   -0.034,
+   -0.0379,
+   1.6653,
+   0.0801
+  ]
+ },
+ {
+  "name": "Right tensor fasciae latae",
+  "group": "surface",
+  "region": "abdomen",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22425",
+  "first": 2860236,
+  "count": 1692,
+  "bounds": [
+   -0.1612,
+   0.8368,
+   0.0136,
+   -0.127,
+   0.997,
+   0.0551
+  ]
+ },
+ {
+  "name": "Right teres major",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32551",
+  "first": 2861928,
+  "count": 1404,
+  "bounds": [
+   -0.1728,
+   1.2672,
+   -0.0821,
+   -0.0859,
+   1.3646,
+   0.0013
+  ]
+ },
+ {
+  "name": "Right teres minor",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA32553",
+  "first": 2863332,
+  "count": 678,
+  "bounds": [
+   -0.1917,
+   1.2982,
+   -0.0679,
+   -0.1043,
+   1.3959,
+   0.0015
+  ]
+ },
+ {
+  "name": "Right thyrohyoid",
+  "group": "surface",
+  "region": "neck",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA13352",
+  "first": 2864010,
+  "count": 1938,
+  "bounds": [
+   -0.0199,
+   1.4753,
+   0.0163,
+   -0.0053,
+   1.5081,
+   0.0449
+  ]
+ },
+ {
+  "name": "Right tibialis anterior",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA22544",
+  "first": 2865948,
+  "count": 3354,
+  "bounds": [
+   -0.1179,
+   0.0397,
+   -0.0077,
+   -0.0658,
+   0.4342,
+   0.0663
+  ]
+ },
+ {
+  "name": "Right vastus lateralis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38930",
+  "first": 2869302,
+  "count": 9024,
+  "bounds": [
+   -0.1597,
+   0.3952,
+   -0.023,
+   -0.0827,
+   0.8667,
+   0.0589
+  ]
+ },
+ {
+  "name": "Right vastus medialis",
+  "group": "surface",
+  "region": "right leg",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38932",
+  "first": 2878326,
+  "count": 6144,
+  "bounds": [
+   -0.1067,
+   0.4182,
+   0.009,
+   -0.0338,
+   0.8165,
+   0.0688
+  ]
+ },
+ {
+  "name": "Right zygomaticus major",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2884470,
+  "count": 4782,
+  "bounds": [
+   -0.0555,
+   1.5274,
+   0.067,
+   -0.026,
+   1.5819,
+   0.0926
+  ]
+ },
+ {
+  "name": "Right zygomaticus minor",
+  "group": "surface",
+  "region": "head",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "",
+  "first": 2889252,
+  "count": 2592,
+  "bounds": [
+   -0.0503,
+   1.5499,
+   0.077,
+   -0.0127,
+   1.5804,
+   0.1013
+  ]
+ },
+ {
+  "name": "Set of dorsal interossei of left hand",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA42405",
+  "first": 2891844,
+  "count": 3414,
+  "bounds": [
+   0.2343,
+   0.7941,
+   0.0386,
+   0.2981,
+   0.8645,
+   0.0664
+  ]
+ },
+ {
+  "name": "Set of dorsal interossei of right hand",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA42404",
+  "first": 2895258,
+  "count": 3414,
+  "bounds": [
+   -0.2981,
+   0.7941,
+   0.0386,
+   -0.2343,
+   0.8645,
+   0.0664
+  ]
+ },
+ {
+  "name": "Set of lumbricals of left hand",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA42399",
+  "first": 2898672,
+  "count": 3588,
+  "bounds": [
+   0.2231,
+   0.7618,
+   0.0465,
+   0.3002,
+   0.8533,
+   0.0799
+  ]
+ },
+ {
+  "name": "Set of lumbricals of right hand",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA42398",
+  "first": 2902260,
+  "count": 3588,
+  "bounds": [
+   -0.3002,
+   0.7618,
+   0.0465,
+   -0.2231,
+   0.8533,
+   0.0799
+  ]
+ },
+ {
+  "name": "Short head of left biceps brachii",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA37685",
+  "first": 2905848,
+  "count": 2472,
+  "bounds": [
+   0.135,
+   1.1429,
+   -0.0045,
+   0.2135,
+   1.4017,
+   0.0309
+  ]
+ },
+ {
+  "name": "Short head of right biceps brachii",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA37684",
+  "first": 2908320,
+  "count": 2472,
+  "bounds": [
+   -0.2135,
+   1.1429,
+   -0.0045,
+   -0.135,
+   1.4017,
+   0.0309
+  ]
+ },
+ {
+  "name": "Spinal part of left deltoid",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA34685",
+  "first": 2910792,
+  "count": 2562,
+  "bounds": [
+   0.0834,
+   1.2654,
+   -0.0777,
+   0.2203,
+   1.4188,
+   0.0009
+  ]
+ },
+ {
+  "name": "Spinal part of right deltoid",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA34684",
+  "first": 2913354,
+  "count": 2562,
+  "bounds": [
+   -0.2203,
+   1.2654,
+   -0.0777,
+   -0.0834,
+   1.4188,
+   0.0009
+  ]
+ },
+ {
+  "name": "Sternocostal part of left pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA79980",
+  "first": 2915916,
+  "count": 9594,
+  "bounds": [
+   0.0039,
+   1.2176,
+   0.0005,
+   0.1886,
+   1.3927,
+   0.1412
+  ]
+ },
+ {
+  "name": "Sternocostal part of right pectoralis major",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA79979",
+  "first": 2925510,
+  "count": 9594,
+  "bounds": [
+   -0.1886,
+   1.2176,
+   0.0005,
+   -0.0039,
+   1.3927,
+   0.1412
+  ]
+ },
+ {
+  "name": "Transverse part of left trapezius",
+  "group": "surface",
+  "region": "chest",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA33585",
+  "first": 2935104,
+  "count": 6018,
+  "bounds": [
+   0.0,
+   1.3805,
+   -0.0912,
+   0.1637,
+   1.4614,
+   -0.009
+  ]
+ },
+ {
+  "name": "Transverse part of right trapezius",
+  "group": "surface",
+  "region": "chest",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA33584",
+  "first": 2941122,
+  "count": 6018,
+  "bounds": [
+   -0.1637,
+   1.3805,
+   -0.0912,
+   0.0,
+   1.4614,
+   -0.009
+  ]
+ },
+ {
+  "name": "Ulnar head of left flexor carpi ulnaris",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38620",
+  "first": 2947140,
+  "count": 2058,
+  "bounds": [
+   0.1882,
+   0.9088,
+   -0.0331,
+   0.2306,
+   1.1222,
+   0.0378
+  ]
+ },
+ {
+  "name": "Ulnar head of left pronator teres",
+  "group": "surface",
+  "region": "left arm",
+  "side": "left",
+  "kind": "muscle",
+  "fma": "FMA38563",
+  "first": 2949198,
+  "count": 1404,
+  "bounds": [
+   0.2037,
+   1.0073,
+   -0.0064,
+   0.2574,
+   1.1026,
+   0.0203
+  ]
+ },
+ {
+  "name": "Ulnar head of right flexor carpi ulnaris",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38619",
+  "first": 2950602,
+  "count": 2058,
+  "bounds": [
+   -0.2306,
+   0.9088,
+   -0.0331,
+   -0.1882,
+   1.1222,
+   0.0378
+  ]
+ },
+ {
+  "name": "Ulnar head of right pronator teres",
+  "group": "surface",
+  "region": "right arm",
+  "side": "right",
+  "kind": "muscle",
+  "fma": "FMA38562",
+  "first": 2952660,
+  "count": 1404,
+  "bounds": [
+   -0.2574,
+   1.0073,
+   -0.0064,
+   -0.2037,
+   1.1026,
+   0.0203
+  ]
+ },
+ {
+  "name": "Inferior lobe of left lung",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 2954064,
+  "count": 27300,
+  "bounds": [
+   0.01828,
+   1.16679,
+   -0.08283,
+   0.12982,
+   1.36094,
+   0.10009
+  ]
+ },
+ {
+  "name": "Inferior lobe of right lung",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 2981364,
+  "count": 24888,
+  "bounds": [
+   -0.13112,
+   1.16986,
+   -0.08324,
+   -0.00262,
+   1.35067,
+   0.09311
+  ]
+ },
+ {
+  "name": "Middle lobe of right lung",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 3006252,
+  "count": 21816,
+  "bounds": [
+   -0.12374,
+   1.21483,
+   -0.04753,
+   -0.0056,
+   1.31924,
+   0.10255
+  ]
+ },
+ {
+  "name": "Superior lobe of left lung",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 3028068,
+  "count": 27180,
+  "bounds": [
+   0.00861,
+   1.21972,
+   -0.06945,
+   0.12307,
+   1.43106,
+   0.10154
+  ]
+ },
+ {
+  "name": "Superior lobe of right lung",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 3055248,
+  "count": 22920,
+  "bounds": [
+   -0.11822,
+   1.29201,
+   -0.07163,
+   -0.00791,
+   1.42964,
+   0.08447
+  ]
+ },
+ {
+  "name": "Brain",
+  "group": "organs",
+  "region": "brain",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 3078168,
+  "count": 761958,
+  "bounds": [
+   -0.06994,
+   1.5425,
+   -0.08983,
+   0.06889,
+   1.70846,
+   0.09018
+  ]
+ },
+ {
+  "name": "Heart",
+  "group": "organs",
+  "region": "heart",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 3840126,
+  "count": 188310,
+  "bounds": [
+   -0.0363,
+   1.25219,
+   -0.00933,
+   0.07914,
+   1.3575,
+   0.0971
+  ]
+ },
+ {
+  "name": "Aorta",
+  "group": "organs",
+  "region": "heart",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4028436,
+  "count": 30564,
+  "bounds": [
+   -0.00683,
+   1.02478,
+   -0.03441,
+   0.03484,
+   1.39509,
+   0.05794
+  ]
+ },
+ {
+  "name": "Left renal artery",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4059000,
+  "count": 864,
+  "bounds": [
+   0.00365,
+   1.11455,
+   0.01726,
+   0.03946,
+   1.12775,
+   0.04081
+  ]
+ },
+ {
+  "name": "Right renal artery",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4059864,
+  "count": 618,
+  "bounds": [
+   -0.04234,
+   1.10318,
+   0.01776,
+   0.01271,
+   1.12672,
+   0.04006
+  ]
+ },
+ {
+  "name": "Left common iliac artery",
+  "group": "organs",
+  "region": "abdomen",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4060482,
+  "count": 744,
+  "bounds": [
+   0.00091,
+   0.97973,
+   0.01113,
+   0.03598,
+   1.04263,
+   0.05022
+  ]
+ },
+ {
+  "name": "Right common iliac artery",
+  "group": "organs",
+  "region": "abdomen",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4061226,
+  "count": 660,
+  "bounds": [
+   -0.0375,
+   0.98146,
+   0.02554,
+   0.01018,
+   1.04267,
+   0.05057
+  ]
+ },
+ {
+  "name": "Superior vena cava",
+  "group": "organs",
+  "region": "heart",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4061886,
+  "count": 1794,
+  "bounds": [
+   -0.02663,
+   1.35281,
+   0.02409,
+   -0.00411,
+   1.38781,
+   0.04778
+  ]
+ },
+ {
+  "name": "Inferior vena cava",
+  "group": "organs",
+  "region": "heart",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4063680,
+  "count": 9240,
+  "bounds": [
+   -0.02683,
+   1.02889,
+   0.02405,
+   -0.00206,
+   1.26853,
+   0.04929
+  ]
+ },
+ {
+  "name": "Pulmonary trunk",
+  "group": "organs",
+  "region": "heart",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4072920,
+  "count": 3906,
+  "bounds": [
+   0.01127,
+   1.3345,
+   0.03702,
+   0.04208,
+   1.37161,
+   0.07936
+  ]
+ },
+ {
+  "name": "Liver",
+  "group": "organs",
+  "region": "liver",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4076826,
+  "count": 390540,
+  "bounds": [
+   -0.11506,
+   1.10594,
+   -0.03617,
+   0.09437,
+   1.26114,
+   0.12291
+  ]
+ },
+ {
+  "name": "Trachea",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4467366,
+  "count": 14988,
+  "bounds": [
+   -0.01312,
+   1.36309,
+   -0.00213,
+   0.01281,
+   1.47344,
+   0.03063
+  ]
+ },
+ {
+  "name": "Main bronchi",
+  "group": "organs",
+  "region": "lungs",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4482354,
+  "count": 25812,
+  "bounds": [
+   -0.05042,
+   1.28203,
+   -0.0185,
+   0.07235,
+   1.376,
+   0.01899
+  ]
+ },
+ {
+  "name": "Esophagus",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4508166,
+  "count": 1734,
+  "bounds": [
+   -0.00881,
+   1.19399,
+   -0.01311,
+   0.0236,
+   1.46839,
+   0.04476
+  ]
+ },
+ {
+  "name": "Stomach",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4509900,
+  "count": 5430,
+  "bounds": [
+   -0.02895,
+   1.11788,
+   0.00198,
+   0.10552,
+   1.23489,
+   0.11487
+  ]
+ },
+ {
+  "name": "Spleen",
+  "group": "organs",
+  "region": "abdomen",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4515330,
+  "count": 3990,
+  "bounds": [
+   0.05563,
+   1.12961,
+   -0.0333,
+   0.11387,
+   1.19984,
+   0.06176
+  ]
+ },
+ {
+  "name": "Pancreas",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4519320,
+  "count": 14670,
+  "bounds": [
+   -0.0479,
+   1.08236,
+   0.01591,
+   0.07267,
+   1.1561,
+   0.06688
+  ]
+ },
+ {
+  "name": "Gallbladder",
+  "group": "organs",
+  "region": "liver",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4533990,
+  "count": 7188,
+  "bounds": [
+   -0.06328,
+   1.12907,
+   0.05065,
+   -0.02684,
+   1.16948,
+   0.09906
+  ]
+ },
+ {
+  "name": "Duodenum",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4541178,
+  "count": 5580,
+  "bounds": [
+   -0.06562,
+   1.06361,
+   0.02439,
+   0.03233,
+   1.15511,
+   0.07742
+  ]
+ },
+ {
+  "name": "Jejunum",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4546758,
+  "count": 18078,
+  "bounds": [
+   -0.08705,
+   0.98721,
+   0.03799,
+   0.10662,
+   1.10165,
+   0.10393
+  ]
+ },
+ {
+  "name": "Ileum",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4564836,
+  "count": 24516,
+  "bounds": [
+   -0.07991,
+   0.88329,
+   0.02768,
+   0.10184,
+   1.03064,
+   0.10026
+  ]
+ },
+ {
+  "name": "Ascending colon",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4589352,
+  "count": 9930,
+  "bounds": [
+   -0.12678,
+   0.94635,
+   0.01123,
+   -0.0639,
+   1.13201,
+   0.06607
+  ]
+ },
+ {
+  "name": "Transverse colon",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4599282,
+  "count": 10416,
+  "bounds": [
+   -0.08875,
+   1.07144,
+   0.02733,
+   0.09661,
+   1.14273,
+   0.11743
+  ]
+ },
+ {
+  "name": "Descending colon",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4609698,
+  "count": 16764,
+  "bounds": [
+   -0.01792,
+   0.90032,
+   -0.02922,
+   0.11748,
+   1.13931,
+   0.06233
+  ]
+ },
+ {
+  "name": "Rectum",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4626462,
+  "count": 6354,
+  "bounds": [
+   -0.02621,
+   0.83533,
+   -0.06822,
+   0.03543,
+   0.95192,
+   -0.00592
+  ]
+ },
+ {
+  "name": "Appendix",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4632816,
+  "count": 1326,
+  "bounds": [
+   -0.08842,
+   0.94359,
+   0.00228,
+   -0.01886,
+   0.96166,
+   0.04129
+  ]
+ },
+ {
+  "name": "Cecum",
+  "group": "organs",
+  "region": "digestive",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4634142,
+  "count": 864,
+  "bounds": [
+   -0.07984,
+   0.9481,
+   0.02768,
+   -0.05138,
+   1.00126,
+   0.06178
+  ]
+ },
+ {
+  "name": "Left kidney",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4635006,
+  "count": 8946,
+  "bounds": [
+   0.03284,
+   1.06249,
+   -0.01991,
+   0.09038,
+   1.16844,
+   0.02069
+  ]
+ },
+ {
+  "name": "Left adrenal gland",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4643952,
+  "count": 11988,
+  "bounds": [
+   0.02732,
+   1.14134,
+   -0.01636,
+   0.07549,
+   1.18622,
+   0.00379
+  ]
+ },
+ {
+  "name": "Left ureter",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4655940,
+  "count": 6186,
+  "bounds": [
+   0.02327,
+   0.89604,
+   -0.01789,
+   0.07938,
+   1.15057,
+   0.04025
+  ]
+ },
+ {
+  "name": "Right kidney",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4662126,
+  "count": 6930,
+  "bounds": [
+   -0.08758,
+   1.04481,
+   -0.0148,
+   -0.03043,
+   1.14924,
+   0.03235
+  ]
+ },
+ {
+  "name": "Right adrenal gland",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4669056,
+  "count": 6882,
+  "bounds": [
+   -0.06253,
+   1.12352,
+   -0.00439,
+   -0.03063,
+   1.1658,
+   0.02284
+  ]
+ },
+ {
+  "name": "Right ureter",
+  "group": "organs",
+  "region": "kidneys",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4675938,
+  "count": 5772,
+  "bounds": [
+   -0.07279,
+   0.8892,
+   -0.01915,
+   -0.0094,
+   1.135,
+   0.03947
+  ]
+ },
+ {
+  "name": "Urinary bladder",
+  "group": "organs",
+  "region": "abdomen",
+  "side": "",
+  "kind": "organ",
+  "fma": "",
+  "first": 4681710,
+  "count": 678,
+  "bounds": [
+   -0.03415,
+   0.86773,
+   -0.02297,
+   0.03262,
+   0.90799,
+   0.04874
+  ]
+ },
+ {
+  "name": "Abdomen",
+  "group": "skin",
+  "region": "abdomen",
+  "side": "",
+  "kind": "skin",
+  "fma": "",
+  "first": 4682388,
+  "count": 44013,
+  "bounds": [
+   -0.1748,
+   0.86201,
+   -0.12172,
+   0.17332,
+   1.18964,
+   0.14054
+  ]
+ },
+ {
+  "name": "Left Arm",
+  "group": "skin",
+  "region": "left arm",
+  "side": "left",
+  "kind": "skin",
+  "fma": "",
+  "first": 4726401,
+  "count": 88443,
+  "bounds": [
+   0.15922,
+   0.72531,
+   -0.10015,
+   0.33283,
+   1.43018,
+   0.12944
+  ]
+ },
+ {
+  "name": "Right Arm",
+  "group": "skin",
+  "region": "right arm",
+  "side": "right",
+  "kind": "skin",
+  "fma": "",
+  "first": 4814844,
+  "count": 89844,
+  "bounds": [
+   -0.33412,
+   0.72531,
+   -0.10117,
+   -0.15718,
+   1.43388,
+   0.12944
+  ]
+ },
+ {
+  "name": "Chest",
+  "group": "skin",
+  "region": "chest",
+  "side": "",
+  "kind": "skin",
+  "fma": "",
+  "first": 4904688,
+  "count": 61869,
+  "bounds": [
+   -0.18198,
+   1.14737,
+   -0.12475,
+   0.18363,
+   1.43741,
+   0.14602
+  ]
+ },
+ {
+  "name": "Head",
+  "group": "skin",
+  "region": "head",
+  "side": "",
+  "kind": "skin",
+  "fma": "",
+  "first": 4966557,
+  "count": 67881,
+  "bounds": [
+   -0.07999,
+   1.49324,
+   -0.10419,
+   0.07864,
+   1.71936,
+   0.12574
+  ]
+ },
+ {
+  "name": "Left Leg",
+  "group": "skin",
+  "region": "left leg",
+  "side": "left",
+  "kind": "skin",
+  "fma": "",
+  "first": 5034438,
+  "count": 122106,
+  "bounds": [
+   -0.00495,
+   -0.00011,
+   -0.12168,
+   0.17485,
+   0.92668,
+   0.16726
+  ]
+ },
+ {
+  "name": "Right Leg",
+  "group": "skin",
+  "region": "right leg",
+  "side": "right",
+  "kind": "skin",
+  "fma": "",
+  "first": 5156544,
+  "count": 122823,
+  "bounds": [
+   -0.17615,
+   -0.00011,
+   -0.12167,
+   0.00484,
+   0.9102,
+   0.16728
+  ]
+ },
+ {
+  "name": "Neck",
+  "group": "skin",
+  "region": "neck",
+  "side": "",
+  "kind": "skin",
+  "fma": "",
+  "first": 5279367,
+  "count": 13167,
+  "bounds": [
+   -0.16866,
+   1.42441,
+   -0.10119,
+   0.16792,
+   1.50819,
+   0.10444
+  ]
+ }
+]

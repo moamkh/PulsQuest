@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "control_pairs": 14,
+  "preset_count": 4,
+  "preset_changed": true,
+  "slider_changed": true,
+  "side_view_degrees": 90,
+  "vertices": 6449,
+  "triangles": 12894,
+  "finite_vertices_and_normals": true,
+  "rendering": "stub canvas; no visual claim",
+  "javascript_syntax": "pass",
+  "html_sha256": "4490b3e31accac6755ce90fad797bc38667db8f4926da5bd35f66097388e217c",
+  "html_unchanged": true
+}
